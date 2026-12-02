@@ -1,7 +1,7 @@
 {
-  "consulta": "2026-12-02T23:34:52+00:00",
-  "novos": 343,
-  "total": 343,
+  "consulta": "2026-12-02T23:37:04+00:00",
+  "novos": 15,
+  "total": 358,
   "cobertura": [
     {
       "fonte": "enare",
@@ -133,7 +133,7 @@
         {
           "pagina": "https://fundmed.org.br/evento/residencia-medica-hcpa-2027/",
           "estado": "links encontrados",
-          "links": 5
+          "links": 3
         },
         {
           "pagina": "https://www.hcpa.edu.br/ensino/ensino-residencia/residencia-medica",
@@ -190,7 +190,8 @@
         },
         {
           "pagina": "https://www.aremg.org.br/noticia/6-webinario-aremg--teste-do-progresso-em-programas-de-residencia-medica/116",
-          "estado": "TimeoutError"
+          "estado": "sem links identificados no HTML",
+          "links": 0
         }
       ]
     },
@@ -388,15 +389,18 @@
         },
         {
           "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/coordenacao-da-coreme/",
-          "estado": "HTTP 503"
+          "estado": "links encontrados",
+          "links": 7
         },
         {
           "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/inscricao-coreme-estagio-profissional-fellowship-2027/",
-          "estado": "HTTP 503"
+          "estado": "links encontrados",
+          "links": 7
         },
         {
           "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/inscricao-processo-seletivo-da-residencia-medica-vagas-remanescentes/",
-          "estado": "HTTP 503"
+          "estado": "links encontrados",
+          "links": 7
         }
       ]
     },
@@ -429,7 +433,8 @@
         },
         {
           "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
-          "estado": "TimeoutError"
+          "estado": "links encontrados",
+          "links": 19
         }
       ]
     },
@@ -439,7 +444,7 @@
         {
           "pagina": "https://sites.uel.br/proppg/residencias/",
           "estado": "links encontrados",
-          "links": 144
+          "links": 109
         }
       ]
     },
@@ -467,7 +472,8 @@
       "paginas": [
         {
           "pagina": "https://nucepe.uespi.br/2026_sel_residencias_uespi_edital_hgv_hilp-2/",
-          "estado": "URLError"
+          "estado": "links encontrados",
+          "links": 1
         }
       ]
     },
@@ -477,7 +483,7 @@
         {
           "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
           "estado": "links encontrados",
-          "links": 34
+          "links": 32
         }
       ]
     },

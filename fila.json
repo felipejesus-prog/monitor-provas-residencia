@@ -177,7 +177,8 @@
     "sinal": "possivel-definitivo",
     "versao": "f081b87faed4583f111e",
     "seq": 20,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "hcpa",
@@ -186,7 +187,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 21,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "hcpa",
@@ -1257,7 +1259,8 @@
     "sinal": "caderno",
     "versao": "",
     "seq": 140,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1266,7 +1269,8 @@
     "sinal": "possivel-definitivo",
     "versao": "433b086c72b46f0b1d48",
     "seq": 141,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1275,7 +1279,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 142,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1284,7 +1289,8 @@
     "sinal": "possivel-definitivo",
     "versao": "972d84e191148bfb6338",
     "seq": 143,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1293,7 +1299,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 144,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1302,7 +1309,8 @@
     "sinal": "possivel-definitivo",
     "versao": "41295af1923284ddf07a",
     "seq": 145,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1311,7 +1319,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 146,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1329,7 +1338,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 148,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1428,7 +1438,8 @@
     "sinal": "caderno",
     "versao": "",
     "seq": 159,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1437,7 +1448,8 @@
     "sinal": "possivel-definitivo",
     "versao": "cd096a12352d267f0293",
     "seq": 160,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1446,7 +1458,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 161,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1455,7 +1468,8 @@
     "sinal": "caderno",
     "versao": "",
     "seq": 162,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1464,7 +1478,8 @@
     "sinal": "possivel-definitivo",
     "versao": "e5023e7b56a3b5c0b29e",
     "seq": 163,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1473,7 +1488,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 164,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1482,7 +1498,8 @@
     "sinal": "possivel-definitivo",
     "versao": "238e839da285aa946846",
     "seq": 165,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1491,7 +1508,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 166,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1500,7 +1518,8 @@
     "sinal": "possivel-definitivo",
     "versao": "5668ecfdfe78978e1782",
     "seq": 167,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1509,7 +1528,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 168,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1518,7 +1538,8 @@
     "sinal": "caderno",
     "versao": "",
     "seq": 169,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1527,7 +1548,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 170,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1536,7 +1558,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 171,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1545,7 +1568,8 @@
     "sinal": "possivel-definitivo",
     "versao": "309b91b1996ada5e2103",
     "seq": 172,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1554,7 +1578,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 173,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1563,7 +1588,8 @@
     "sinal": "possivel-definitivo",
     "versao": "b9cd39a7828af26488d3",
     "seq": 174,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1572,7 +1598,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 175,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1581,7 +1608,8 @@
     "sinal": "possivel-definitivo",
     "versao": "c8528e0d57be234d8b4b",
     "seq": 176,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -1590,7 +1618,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 177,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -2157,7 +2186,8 @@
     "sinal": "possivel-definitivo",
     "versao": "da5fceb136b330bcdec4",
     "seq": 240,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -2166,7 +2196,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 241,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -2211,7 +2242,8 @@
     "sinal": "possivel-definitivo",
     "versao": "fde7f6eef076d40a4d73",
     "seq": 246,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -2247,7 +2279,8 @@
     "sinal": "caderno",
     "versao": "",
     "seq": 250,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -2265,7 +2298,8 @@
     "sinal": "possivel-definitivo",
     "versao": "fec4a393e822a4ca4c20",
     "seq": 252,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -2346,7 +2380,8 @@
     "sinal": "possivel-definitivo",
     "versao": "e6141d6d4086e3a1988f",
     "seq": 261,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -2355,7 +2390,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 262,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -2364,7 +2400,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 263,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "uel",
@@ -2904,7 +2941,8 @@
     "sinal": "possivel-definitivo",
     "versao": "39e2619968f40e948472",
     "seq": 323,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "cmmg",
@@ -2958,7 +2996,8 @@
     "sinal": "gabarito-preliminar",
     "versao": "",
     "seq": 329,
-    "vistoEm": "2026-12-02T23:34:52+00:00"
+    "vistoEm": "2026-12-02T23:34:52+00:00",
+    "foraDoEscopo": true
   },
   {
     "fonte": "cmmg",
@@ -3085,5 +3124,140 @@
     "versao": "",
     "seq": 343,
     "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 344,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "url": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 345,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "url": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr/memorial-da-residencia-medica-do-hgcr-2023/download",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 346,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "url": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr/regulamento-do-coreme-hgcr-2021-assinado/download",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 347,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "url": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr/portaria-coreme-atual-diario-oficial-20-07-2023/download",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 348,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "url": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr?start=20",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 349,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/assistencia-farmaceutica-diaf/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 350,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/aps/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 351,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/conselhos-e-comissoes/conselho-estadual-de-saude-ces/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 352,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/conselhos-e-comissoes/comissaointergestores-bipartite-cib/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 353,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "url": "https://saude.sc.gov.br/index.php/servicos/conselhos-e-comissoes/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 354,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/organizacoes-sociais/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 355,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "url": "https://saude.sc.gov.br/index.php/servicos/regulacao/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 356,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/superintendencia-de-urgencia-e-emergencia-sue-main/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 357,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "uespi",
+    "pagina": "https://nucepe.uespi.br/2026_sel_residencias_uespi_edital_hgv_hilp-2/",
+    "url": "https://nucepe.uespi.br/wp-content/uploads/2026/11/resultado_impugnacao_residencias_medicas_2026.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 358,
+    "vistoEm": "2026-12-02T23:37:04+00:00"
   }
 ]
