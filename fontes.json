@@ -1,0 +1,362 @@
+[
+  {
+    "id": "enare",
+    "nome": "ENARE / Ebserh (Enamed)",
+    "paginas": [
+      "https://www.gov.br/ebserh/pt-br/hospitais-universitarios/enare",
+      "https://enare2026.conhecimento.fgv.br/",
+      "https://enare2026.conhecimento.fgv.br/provas/",
+      "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos"
+    ],
+    "dominiosDocumentos": [
+      "download.inep.gov.br"
+    ]
+  },
+  {
+    "id": "usp-sp",
+    "nome": "USP-SP / FUVEST",
+    "paginas": [
+      "https://www.fuvest.br/residencia-medica/",
+      "https://www.fuvest.br/residencia-medica-provas-e-gabarito/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "unicamp",
+    "nome": "UNICAMP / COMVEST",
+    "paginas": [
+      "https://www.comvest.unicamp.br/",
+      "https://portal.fcm.unicamp.br/provas-disponibilizadas-2027/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "unesp",
+    "nome": "UNESP / VUNESP",
+    "paginas": [
+      "https://www.vunesp.com.br/",
+      "https://www.vunesp.com.br/FMHO2602"
+    ],
+    "dominiosDocumentos": [
+      "documento.vunesp.com.br"
+    ]
+  },
+  {
+    "id": "unifesp",
+    "nome": "UNIFESP",
+    "paginas": [
+      "https://residenciamedica.unifesp.br/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "sus-sp",
+    "nome": "SUS-SP",
+    "paginas": [
+      "https://www.quadrix.org.br/",
+      "https://saude.sp.gov.br/",
+      "https://www.vunesp.com.br/SESA2601"
+    ],
+    "dominiosDocumentos": [
+      "documento.vunesp.com.br"
+    ]
+  },
+  {
+    "id": "iamspe",
+    "nome": "IAMSPE-SP",
+    "paginas": [
+      "https://www.iamspe.sp.gov.br/",
+      "https://www.iamspe.sp.gov.br/iamspe/noticias/residencia_medica"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "hcpa",
+    "nome": "HCPA",
+    "paginas": [
+      "https://www.hcpa.edu.br/",
+      "https://fundmed.org.br/evento/residencia-medica-hcpa-2027/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "amrigs",
+    "nome": "AMRIGS",
+    "paginas": [
+      "https://www.amrigs.org.br/",
+      "https://www.amrigs.org.br/prova/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "psu-mg",
+    "nome": "PSU-MG / AREMG",
+    "paginas": [
+      "https://www.aremg.org.br/",
+      "https://www.aremg.org.br/detalhes-do-processo/gabarito-preliminar-de-prova--psu-mg-2027/2415"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "ses-rj",
+    "nome": "SES-RJ / UERJ",
+    "paginas": [
+      "https://www.cepuerj.uerj.br/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "ses-pe",
+    "nome": "SES-PE / UPENET",
+    "paginas": [
+      "https://www.upenet.com.br/",
+      "https://www.upenet.com.br/concursos/2027/27_RED_MED/?concurso=27_resid_Med"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "scm-rp",
+    "nome": "SCM-RP",
+    "paginas": [
+      "https://www.stacasarp.com.br/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "amp-pr",
+    "nome": "AMP / Paraná",
+    "paginas": [
+      "https://ucamp.org.br/residencia-medica"
+    ],
+    "dominiosDocumentos": [
+      "cms.amp.org.br"
+    ]
+  },
+  {
+    "id": "psu-ba",
+    "nome": "PSU Bahia / ABAEM",
+    "paginas": [
+      "https://strixeducacao.com.br/evento/abaem-processo-seletivo-unificado-de-residencia-medica-bahia-2027/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "fepecs-df",
+    "nome": "SES-DF / FEPECS",
+    "paginas": [
+      "https://residenciamedica.fepecs.edu.br/processo-seletivo/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "psu-go",
+    "nome": "PSU Goiás / AREMG",
+    "paginas": [
+      "https://www.aremg.org.br/detalhes-do-processo/gabarito-preliminar-de-prova--psu-go-2027/2420",
+      "https://www.aremg.org.br/"
+    ],
+    "dominiosDocumentos": [
+      "www.aremg.org.br"
+    ]
+  },
+  {
+    "id": "uepa",
+    "nome": "PSU Pará / UEPA",
+    "paginas": [
+      "https://prosel.uepa.br/rm2027/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "cerem-am",
+    "nome": "PSURM Amazonas / AREMAM",
+    "paginas": [
+      "https://cermam.com.br/acompanhamento-editais/",
+      "https://inscricao.cermam.com.br/index.php/processos/318"
+    ],
+    "dominiosDocumentos": [
+      "inscricao.cermam.com.br"
+    ]
+  },
+  {
+    "id": "hcrp",
+    "nome": "USP Ribeirão Preto / HCRP",
+    "paginas": [
+      "https://extranet2.hcrp.usp.br/novorh/ListaArquivos.aspx?area=6&edital=3650&s=3"
+    ],
+    "dominiosDocumentos": [
+      "extranet.hcrp.usp.br"
+    ]
+  },
+  {
+    "id": "resmed-ce",
+    "nome": "Seleção de residência médica do Ceará / ARES",
+    "paginas": [
+      "https://www.resmedceara.ufc.br/ares/processo-seletivo-resmed"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "einstein",
+    "nome": "Hospital Israelita Albert Einstein",
+    "paginas": [
+      "https://www.vunesp.com.br/FEAE2603"
+    ],
+    "dominiosDocumentos": [
+      "documento.vunesp.com.br"
+    ]
+  },
+  {
+    "id": "sirio",
+    "nome": "Hospital Sírio-Libanês",
+    "paginas": [
+      "https://www.vunesp.com.br/HSLI2601"
+    ],
+    "dominiosDocumentos": [
+      "documento.vunesp.com.br"
+    ]
+  },
+  {
+    "id": "famema",
+    "nome": "Faculdade de Medicina de Marília",
+    "paginas": [
+      "https://www.famema.br/pos-graduacao-lato-sensu/residencia-medica/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "famerp",
+    "nome": "Faculdade de Medicina de São José do Rio Preto",
+    "paginas": [
+      "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "ses-sc",
+    "nome": "Secretaria de Estado da Saúde de SC",
+    "paginas": [
+      "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "uel",
+    "nome": "Universidade Estadual de Londrina",
+    "paginas": [
+      "https://sites.uel.br/proppg/residencias/"
+    ],
+    "dominiosDocumentos": [
+      "www.cops.uel.br"
+    ]
+  },
+  {
+    "id": "uem",
+    "nome": "Universidade Estadual de Maringá",
+    "paginas": [
+      "https://dmd.uem.br/coreme/processo-seletivo/2027/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "hrms",
+    "nome": "Hospital Regional de Mato Grosso do Sul",
+    "paginas": [
+      "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "uespi",
+    "nome": "UESPI / NUCEPE",
+    "paginas": [
+      "https://nucepe.uespi.br/2026_sel_residencias_uespi_edital_hgv_hilp-2/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "cmmg",
+    "nome": "Ciências Médicas de Minas Gerais",
+    "paginas": [
+      "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "hospital-amor",
+    "nome": "Hospital de Amor de Barretos",
+    "paginas": [
+      "https://iep.hospitaldeamor.com.br/ensino/residencia/medica/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "fmabc",
+    "nome": "Centro Universitário FMABC",
+    "paginas": [
+      "https://www.fmabc.br/noticias/fmabc-prorroga-inscricoes-para-residencia-medica-2027-ate-6-de-novembro"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "emescam",
+    "nome": "EMESCAM",
+    "paginas": [
+      "https://emescam.br/candidato/residencia-medica/residencia-medica-gabaritos/",
+      "https://emescam.br/candidato/residencia-medica/residencia-medica-editais/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "esp-pb",
+    "nome": "Escola de Saúde Pública da Paraíba",
+    "paginas": [
+      "https://www.esp.pb.gov.br/editais/editais-abertos"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "puc-sp",
+    "nome": "PUC-SP / Sorocaba",
+    "paginas": [
+      "https://www.j.pucsp.br/noticia/puc-sp-abre-inscricoes-para-residencia-medica-2027"
+    ],
+    "dominiosDocumentos": [
+      "vestibular3.pucsp.br"
+    ]
+  },
+  {
+    "id": "into",
+    "nome": "Instituto Nacional de Traumatologia e Ortopedia",
+    "paginas": [
+      "https://www.into.saude.gov.br/ensino/residencia/lista-residencia"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "pequeno-principe",
+    "nome": "Hospital Pequeno Príncipe",
+    "paginas": [
+      "https://pequenoprincipe.org.br/profissionais-da-saude/residencias/residencia-medica/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "erasto",
+    "nome": "Hospital Erasto Gaertner",
+    "paginas": [
+      "https://erastogaertner.com.br/residencia-medica-2026-27-217/"
+    ],
+    "dominiosDocumentos": []
+  },
+  {
+    "id": "diretorio-vunesp",
+    "nome": "Diretório de processos da Vunesp",
+    "paginas": [
+      "https://www.vunesp.com.br/?b=resid%C3%AAncia+m%C3%A9dica"
+    ],
+    "dominiosDocumentos": [
+      "documento.vunesp.com.br"
+    ]
+  }
+]

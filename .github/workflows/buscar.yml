@@ -1,0 +1,29 @@
+name: Buscar publicações das bancas
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fila-de-provas
+  cancel-in-progress: false
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Testar classificação e histórico
+        run: python3 -m unittest -q
+      - name: Consultar fontes públicas
+        id: busca
+        run: python3 monitor.py
+      - name: Guardar fila e cobertura desta rodada
+        if: always() && steps.busca.outcome != 'skipped'
+        run: |
+          if [ ! -f ultima-busca.json ]; then exit 1; fi
+          git add -- fila.json ultima-busca.json
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Registrar publicações e cobertura da busca semanal'
+          git push
