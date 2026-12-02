@@ -21,6 +21,10 @@ def normalizar(s):
     return ''.join(c for c in unicodedata.normalize('NFKD', s.casefold()) if not unicodedata.combining(c))
 
 
+def fora_do_escopo(texto):
+    return bool(re.search(r'vestibular.de.graduacao|multiprofissional|uniprofissional|enfermagem|fisioterapia|fonoaudiologia|servico.social|terapia.ocupacional|odontologia|bucomaxilo|ctbmf|residencia.veterinaria|residencia.em.farmacia|residencia.em.nutricao|autoavalia[cç][aã]o', normalizar(unquote(texto))))
+
+
 def classificar(texto):
     t = normalizar(texto).replace('-', ' ').replace('_', ' ')
     if re.search(r'vestibular|multiprofissional|uniprofissional|enfermagem|odontologia|graduacao|concurso publico para provimento', t):
@@ -96,6 +100,8 @@ def links_publicos(html, base, dominios):
             if not permitido(url, dominios):
                 continue
         except ValueError:
+            continue
+        if fora_do_escopo(nome + ' ' + u.path + ' ' + urlsplit(base).path):
             continue
         sinal = classificar(nome + ' ' + unquote(u.path.rsplit('/', 1)[-1]))
         if not sinal:
@@ -178,7 +184,7 @@ def observar(fonte):
 
 
 def atualizar(fila, atuais, agora):
-    historico = list(fila)
+    historico = [dict(x, foraDoEscopo=True) if fora_do_escopo(x["url"] + " " + x["pagina"]) else x for x in fila]
     ultima = {(x['fonte'], x['url'], x['sinal']): x for x in fila}
     for item in atuais:
         chave = (item['fonte'], item['url'], item['sinal'])
