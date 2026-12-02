@@ -1,0 +1,587 @@
+{
+  "consulta": "2026-12-02T23:34:52+00:00",
+  "novos": 343,
+  "total": 343,
+  "cobertura": [
+    {
+      "fonte": "enare",
+      "paginas": [
+        {
+          "pagina": "https://www.gov.br/ebserh/pt-br/hospitais-universitarios/enare",
+          "estado": "HTTP 404"
+        },
+        {
+          "pagina": "https://enare2026.conhecimento.fgv.br/",
+          "estado": "URLError"
+        },
+        {
+          "pagina": "https://enare2026.conhecimento.fgv.br/provas/",
+          "estado": "URLError"
+        },
+        {
+          "pagina": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos",
+          "estado": "links encontrados",
+          "links": 1
+        }
+      ]
+    },
+    {
+      "fonte": "usp-sp",
+      "paginas": [
+        {
+          "pagina": "https://www.fuvest.br/residencia-medica/",
+          "estado": "links encontrados",
+          "links": 3
+        },
+        {
+          "pagina": "https://www.fuvest.br/residencia-medica-provas-e-gabarito/",
+          "estado": "links encontrados",
+          "links": 7
+        },
+        {
+          "pagina": "https://www.fuvest.br/residencia-medica-fmusp-fuvest-divulga-locais-das-provas-em-20-11/",
+          "estado": "links encontrados",
+          "links": 1
+        },
+        {
+          "pagina": "https://www.fuvest.br/residencia-medica-fmusp-inscricoes-prorrogadas-ate-28-10/",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        },
+        {
+          "pagina": "https://www.fuvest.br/residencia-medica-fmusp-inscricoes-poderao-ser-feitas-entre-06-e-26-10/",
+          "estado": "links encontrados",
+          "links": 1
+        }
+      ]
+    },
+    {
+      "fonte": "unicamp",
+      "paginas": [
+        {
+          "pagina": "https://www.comvest.unicamp.br/",
+          "estado": "restrita por robots.txt"
+        },
+        {
+          "pagina": "https://portal.fcm.unicamp.br/provas-disponibilizadas-2027/",
+          "estado": "HTTP 429"
+        }
+      ]
+    },
+    {
+      "fonte": "unesp",
+      "paginas": [
+        {
+          "pagina": "https://www.vunesp.com.br/",
+          "estado": "HTTP 403"
+        },
+        {
+          "pagina": "https://www.vunesp.com.br/FMHO2602",
+          "estado": "HTTP 403"
+        }
+      ]
+    },
+    {
+      "fonte": "unifesp",
+      "paginas": [
+        {
+          "pagina": "https://residenciamedica.unifesp.br/",
+          "estado": "URLError"
+        }
+      ]
+    },
+    {
+      "fonte": "sus-sp",
+      "paginas": [
+        {
+          "pagina": "https://www.quadrix.org.br/",
+          "estado": "HTTP 403"
+        },
+        {
+          "pagina": "https://saude.sp.gov.br/",
+          "estado": "URLError"
+        },
+        {
+          "pagina": "https://www.vunesp.com.br/SESA2601",
+          "estado": "HTTP 403"
+        }
+      ]
+    },
+    {
+      "fonte": "iamspe",
+      "paginas": [
+        {
+          "pagina": "https://www.iamspe.sp.gov.br/",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        },
+        {
+          "pagina": "https://www.iamspe.sp.gov.br/iamspe/noticias/residencia_medica",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        }
+      ]
+    },
+    {
+      "fonte": "hcpa",
+      "paginas": [
+        {
+          "pagina": "https://www.hcpa.edu.br/",
+          "estado": "links encontrados",
+          "links": 4
+        },
+        {
+          "pagina": "https://fundmed.org.br/evento/residencia-medica-hcpa-2027/",
+          "estado": "links encontrados",
+          "links": 5
+        },
+        {
+          "pagina": "https://www.hcpa.edu.br/ensino/ensino-residencia/residencia-medica",
+          "estado": "links encontrados",
+          "links": 5
+        },
+        {
+          "pagina": "https://www.hcpa.edu.br/ensino/ensino-residencia/residencia-medica/residencia-medica-processo-seletivo",
+          "estado": "links encontrados",
+          "links": 4
+        },
+        {
+          "pagina": "https://www.hcpa.edu.br/ensino/ensino-residencia/residencia-medica/residencia-medica-estagio-optativo",
+          "estado": "links encontrados",
+          "links": 4
+        },
+        {
+          "pagina": "https://www.hcpa.edu.br/ensino/ensino-residencia/residencia-medica/residencia-medica-formularios",
+          "estado": "links encontrados",
+          "links": 4
+        }
+      ]
+    },
+    {
+      "fonte": "amrigs",
+      "paginas": [
+        {
+          "pagina": "https://www.amrigs.org.br/",
+          "estado": "HTTP 403"
+        },
+        {
+          "pagina": "https://www.amrigs.org.br/prova/",
+          "estado": "HTTP 403"
+        }
+      ]
+    },
+    {
+      "fonte": "psu-mg",
+      "paginas": [
+        {
+          "pagina": "https://www.aremg.org.br/",
+          "estado": "links encontrados",
+          "links": 3
+        },
+        {
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/gabarito-preliminar-de-prova--psu-mg-2027/2415",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        },
+        {
+          "pagina": "https://www.aremg.org.br/sobre-aremg",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        },
+        {
+          "pagina": "https://www.aremg.org.br/noticia/6-webinario-aremg--teste-do-progresso-em-programas-de-residencia-medica/116",
+          "estado": "TimeoutError"
+        }
+      ]
+    },
+    {
+      "fonte": "ses-rj",
+      "paginas": [
+        {
+          "pagina": "https://www.cepuerj.uerj.br/",
+          "estado": "URLError"
+        }
+      ]
+    },
+    {
+      "fonte": "ses-pe",
+      "paginas": [
+        {
+          "pagina": "https://www.upenet.com.br/",
+          "estado": "links encontrados",
+          "links": 1
+        },
+        {
+          "pagina": "https://www.upenet.com.br/concursos/2027/27_RED_MED/?concurso=27_resid_Med",
+          "estado": "links encontrados",
+          "links": 2
+        }
+      ]
+    },
+    {
+      "fonte": "scm-rp",
+      "paginas": [
+        {
+          "pagina": "https://www.stacasarp.com.br/",
+          "estado": "URLError"
+        }
+      ]
+    },
+    {
+      "fonte": "amp-pr",
+      "paginas": [
+        {
+          "pagina": "https://ucamp.org.br/residencia-medica",
+          "estado": "links encontrados",
+          "links": 2
+        }
+      ]
+    },
+    {
+      "fonte": "psu-ba",
+      "paginas": [
+        {
+          "pagina": "https://strixeducacao.com.br/evento/abaem-processo-seletivo-unificado-de-residencia-medica-bahia-2027/",
+          "estado": "URLError"
+        }
+      ]
+    },
+    {
+      "fonte": "fepecs-df",
+      "paginas": [
+        {
+          "pagina": "https://residenciamedica.fepecs.edu.br/processo-seletivo/",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        }
+      ]
+    },
+    {
+      "fonte": "psu-go",
+      "paginas": [
+        {
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/gabarito-preliminar-de-prova--psu-go-2027/2420",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        },
+        {
+          "pagina": "https://www.aremg.org.br/",
+          "estado": "links encontrados",
+          "links": 3
+        },
+        {
+          "pagina": "https://www.aremg.org.br/sobre-aremg",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        },
+        {
+          "pagina": "https://www.aremg.org.br/noticia/6-webinario-aremg--teste-do-progresso-em-programas-de-residencia-medica/116",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        }
+      ]
+    },
+    {
+      "fonte": "uepa",
+      "paginas": [
+        {
+          "pagina": "https://prosel.uepa.br/rm2027/",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        }
+      ]
+    },
+    {
+      "fonte": "cerem-am",
+      "paginas": [
+        {
+          "pagina": "https://cermam.com.br/acompanhamento-editais/",
+          "estado": "links encontrados",
+          "links": 1
+        },
+        {
+          "pagina": "https://inscricao.cermam.com.br/index.php/processos/318",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        }
+      ]
+    },
+    {
+      "fonte": "hcrp",
+      "paginas": [
+        {
+          "pagina": "https://extranet2.hcrp.usp.br/novorh/ListaArquivos.aspx?area=6&edital=3650&s=3",
+          "estado": "links encontrados",
+          "links": 3
+        },
+        {
+          "pagina": "https://extranet2.hcrp.usp.br/novorh/ListaArquivos.aspx?s=3&edital=3650&area=4",
+          "estado": "links encontrados",
+          "links": 4
+        },
+        {
+          "pagina": "https://extranet2.hcrp.usp.br/novorh/ListaArquivos.aspx?s=3&edital=3650&area=5",
+          "estado": "links encontrados",
+          "links": 4
+        },
+        {
+          "pagina": "https://extranet2.hcrp.usp.br/novorh/ListaArquivos.aspx?s=3&edital=3650&area=17",
+          "estado": "links encontrados",
+          "links": 3
+        }
+      ]
+    },
+    {
+      "fonte": "resmed-ce",
+      "paginas": [
+        {
+          "pagina": "https://www.resmedceara.ufc.br/ares/processo-seletivo-resmed",
+          "estado": "URLError"
+        }
+      ]
+    },
+    {
+      "fonte": "einstein",
+      "paginas": [
+        {
+          "pagina": "https://www.vunesp.com.br/FEAE2603",
+          "estado": "HTTP 403"
+        }
+      ]
+    },
+    {
+      "fonte": "sirio",
+      "paginas": [
+        {
+          "pagina": "https://www.vunesp.com.br/HSLI2601",
+          "estado": "HTTP 403"
+        }
+      ]
+    },
+    {
+      "fonte": "famema",
+      "paginas": [
+        {
+          "pagina": "https://www.famema.br/pos-graduacao-lato-sensu/residencia-medica/",
+          "estado": "links encontrados",
+          "links": 2
+        }
+      ]
+    },
+    {
+      "fonte": "famerp",
+      "paginas": [
+        {
+          "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+          "estado": "links encontrados",
+          "links": 36
+        },
+        {
+          "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/",
+          "estado": "links encontrados",
+          "links": 7
+        },
+        {
+          "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/?utm_source=Rodape&utm_medium=sessao-rodape-ensino&utm_campaign=COREME",
+          "estado": "links encontrados",
+          "links": 7
+        },
+        {
+          "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/coordenacao-da-coreme/",
+          "estado": "HTTP 503"
+        },
+        {
+          "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/inscricao-coreme-estagio-profissional-fellowship-2027/",
+          "estado": "HTTP 503"
+        },
+        {
+          "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/inscricao-processo-seletivo-da-residencia-medica-vagas-remanescentes/",
+          "estado": "HTTP 503"
+        }
+      ]
+    },
+    {
+      "fonte": "ses-sc",
+      "paginas": [
+        {
+          "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+          "estado": "links encontrados",
+          "links": 14
+        },
+        {
+          "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+          "estado": "links encontrados",
+          "links": 22
+        },
+        {
+          "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+          "estado": "links encontrados",
+          "links": 26
+        },
+        {
+          "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+          "estado": "links encontrados",
+          "links": 16
+        },
+        {
+          "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+          "estado": "HTTP 404"
+        },
+        {
+          "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+          "estado": "TimeoutError"
+        }
+      ]
+    },
+    {
+      "fonte": "uel",
+      "paginas": [
+        {
+          "pagina": "https://sites.uel.br/proppg/residencias/",
+          "estado": "links encontrados",
+          "links": 144
+        }
+      ]
+    },
+    {
+      "fonte": "uem",
+      "paginas": [
+        {
+          "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/",
+          "estado": "URLError"
+        }
+      ]
+    },
+    {
+      "fonte": "hrms",
+      "paginas": [
+        {
+          "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+          "estado": "links encontrados",
+          "links": 21
+        }
+      ]
+    },
+    {
+      "fonte": "uespi",
+      "paginas": [
+        {
+          "pagina": "https://nucepe.uespi.br/2026_sel_residencias_uespi_edital_hgv_hilp-2/",
+          "estado": "URLError"
+        }
+      ]
+    },
+    {
+      "fonte": "cmmg",
+      "paginas": [
+        {
+          "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+          "estado": "links encontrados",
+          "links": 34
+        }
+      ]
+    },
+    {
+      "fonte": "hospital-amor",
+      "paginas": [
+        {
+          "pagina": "https://iep.hospitaldeamor.com.br/ensino/residencia/medica/",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        }
+      ]
+    },
+    {
+      "fonte": "fmabc",
+      "paginas": [
+        {
+          "pagina": "https://www.fmabc.br/noticias/fmabc-prorroga-inscricoes-para-residencia-medica-2027-ate-6-de-novembro",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        }
+      ]
+    },
+    {
+      "fonte": "emescam",
+      "paginas": [
+        {
+          "pagina": "https://emescam.br/candidato/residencia-medica/residencia-medica-gabaritos/",
+          "estado": "links encontrados",
+          "links": 1
+        },
+        {
+          "pagina": "https://emescam.br/candidato/residencia-medica/residencia-medica-editais/",
+          "estado": "links encontrados",
+          "links": 1
+        },
+        {
+          "pagina": "https://emescam.br/candidato/residencia-medica/",
+          "estado": "links encontrados",
+          "links": 1
+        }
+      ]
+    },
+    {
+      "fonte": "esp-pb",
+      "paginas": [
+        {
+          "pagina": "https://www.esp.pb.gov.br/editais/editais-abertos",
+          "estado": "URLError"
+        }
+      ]
+    },
+    {
+      "fonte": "puc-sp",
+      "paginas": [
+        {
+          "pagina": "https://www.j.pucsp.br/noticia/puc-sp-abre-inscricoes-para-residencia-medica-2027",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        }
+      ]
+    },
+    {
+      "fonte": "into",
+      "paginas": [
+        {
+          "pagina": "https://www.into.saude.gov.br/ensino/residencia/lista-residencia",
+          "estado": "URLError"
+        }
+      ]
+    },
+    {
+      "fonte": "pequeno-principe",
+      "paginas": [
+        {
+          "pagina": "https://pequenoprincipe.org.br/profissionais-da-saude/residencias/residencia-medica/",
+          "estado": "links encontrados",
+          "links": 1
+        }
+      ]
+    },
+    {
+      "fonte": "erasto",
+      "paginas": [
+        {
+          "pagina": "https://erastogaertner.com.br/residencia-medica-2026-27-217/",
+          "estado": "links encontrados",
+          "links": 1
+        },
+        {
+          "pagina": "https://erastogaertner.com.br/residencia-medica-2026-2027-220/",
+          "estado": "links encontrados",
+          "links": 2
+        }
+      ]
+    },
+    {
+      "fonte": "diretorio-vunesp",
+      "paginas": [
+        {
+          "pagina": "https://www.vunesp.com.br/?b=resid%C3%AAncia+m%C3%A9dica",
+          "estado": "HTTP 403"
+        }
+      ]
+    }
+  ]
+}

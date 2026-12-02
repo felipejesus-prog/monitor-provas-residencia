@@ -1,0 +1,3089 @@
+[
+  {
+    "fonte": "enare",
+    "pagina": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos",
+    "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos",
+    "sinal": "gabarito",
+    "versao": "",
+    "seq": 1,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica/",
+    "url": "https://www.fuvest.br/residencia-medica-fmusp-fuvest-divulga-locais-das-provas-em-20-11/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 2,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica/",
+    "url": "https://www.fuvest.br/residencia-medica-fmusp-inscricoes-prorrogadas-ate-28-10/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 3,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica/",
+    "url": "https://www.fuvest.br/residencia-medica-fmusp-inscricoes-poderao-ser-feitas-entre-06-e-26-10/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 4,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica-provas-e-gabarito/",
+    "url": "https://www.fuvest.br/wp-content/uploads/rm2026-gabarito-AD-areasbasicas-acessodireto-retificado.pdf",
+    "sinal": "gabarito",
+    "versao": "a5e3c428b191f8e279bd",
+    "seq": 5,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica-provas-e-gabarito/",
+    "url": "https://www.fuvest.br/wp-content/uploads/rm2026-gabarito-ECM-especialidades-clinicas-retificado.pdf",
+    "sinal": "gabarito",
+    "versao": "2b4803bdb0f943bbcbd6",
+    "seq": 6,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica-provas-e-gabarito/",
+    "url": "https://www.fuvest.br/wp-content/uploads/rm2026-gabarito-EPD-especialidades-pediatricas-retificado.pdf",
+    "sinal": "gabarito",
+    "versao": "d7ea97cec316f9a69712",
+    "seq": 7,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica-provas-e-gabarito/",
+    "url": "https://www.fuvest.br/wp-content/uploads/rm2026-gabarito-EC-especialidades-cirurgicas-retificado.pdf",
+    "sinal": "gabarito",
+    "versao": "358abd64f03fdd3a4f48",
+    "seq": 8,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica-provas-e-gabarito/",
+    "url": "https://www.fuvest.br/wp-content/uploads/rm2026-gabarito-E0-especialidades-retificado.pdf",
+    "sinal": "gabarito",
+    "versao": "909e4634a21a8cf810ef",
+    "seq": 9,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica-provas-e-gabarito/",
+    "url": "https://www.fuvest.br/wp-content/uploads/rm2026-gabarito-AA-anosadicionais-retificado.pdf",
+    "sinal": "gabarito",
+    "versao": "232e0b9a0b932903acd6",
+    "seq": 10,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica-provas-e-gabarito/",
+    "url": "https://www.fuvest.br/wp-content/uploads/rm2026-gabarito-A-areasatuacoes-retificado.pdf",
+    "sinal": "gabarito",
+    "versao": "d7d9ea75d1a26bda1040",
+    "seq": 11,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica-fmusp-fuvest-divulga-locais-das-provas-em-20-11/",
+    "url": "https://www.fuvest.br/residencia-medica/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 12,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcpa",
+    "pagina": "https://www.hcpa.edu.br/",
+    "url": "https://www.hcpa.edu.br/ensino/ensino-residencia/residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 13,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcpa",
+    "pagina": "https://www.hcpa.edu.br/",
+    "url": "https://www.hcpa.edu.br/ensino/ensino-residencia/residencia-medica/residencia-medica-processo-seletivo",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 14,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcpa",
+    "pagina": "https://www.hcpa.edu.br/",
+    "url": "https://www.hcpa.edu.br/ensino/ensino-residencia/residencia-medica/residencia-medica-estagio-optativo",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 15,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcpa",
+    "pagina": "https://www.hcpa.edu.br/",
+    "url": "https://www.hcpa.edu.br/ensino/ensino-residencia/residencia-medica/residencia-medica-formularios",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 16,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcpa",
+    "pagina": "https://fundmed.org.br/evento/residencia-medica-hcpa-2027/",
+    "url": "https://fundmed.org.br/website/wp-content/uploads/2026/08/FAQ_Residencia_Medica-1-1.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 17,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcpa",
+    "pagina": "https://fundmed.org.br/evento/residencia-medica-hcpa-2027/",
+    "url": "https://fundmed.org.br/website/wp-content/uploads/2026/08/HCPA-MEDICA-Gabarito-e-resultado-definitivo-da-prova-objetiva-e-convocacao-para-analise-curricular.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "27d5b69413b2a654ced5",
+    "seq": 18,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcpa",
+    "pagina": "https://fundmed.org.br/evento/residencia-medica-hcpa-2027/",
+    "url": "https://fundmed.org.br/website/wp-content/uploads/2026/08/HCPA-MEDICA-Gabarito-preliminar-e-disponibilizacao-do-resultado-preliminar-da-prova-objetiva.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 19,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcpa",
+    "pagina": "https://fundmed.org.br/evento/residencia-medica-hcpa-2027/",
+    "url": "https://fundmed.org.br/website/wp-content/uploads/2026/08/Autoavaliacao-Gabarito-definitivo-e-sobre-o-boletim-individual-de-desempenho.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "f081b87faed4583f111e",
+    "seq": 20,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcpa",
+    "pagina": "https://fundmed.org.br/evento/residencia-medica-hcpa-2027/",
+    "url": "https://fundmed.org.br/website/wp-content/uploads/2026/08/Autoavaliacao-Gabarito-preliminar.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 21,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcpa",
+    "pagina": "https://www.hcpa.edu.br/ensino/ensino-residencia/residencia-medica",
+    "url": "https://www.hcpa.edu.br/downloads/coreme/sei_hcpa_-_1511018_-_ato_de_designacao.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 22,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "psu-mg",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/detalhes-do-processo/gabarito-preliminar-de-prova--psu-go-2027/2420",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 23,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "psu-mg",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/sobre-aremg",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 24,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "psu-mg",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/noticia/6-webinario-aremg--teste-do-progresso-em-programas-de-residencia-medica/116",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 25,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-pe",
+    "pagina": "https://www.upenet.com.br/",
+    "url": "https://www.upenet.com.br/concursos/2027/27_RED_MED/?concurso=27_resid_Med",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 26,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-pe",
+    "pagina": "https://www.upenet.com.br/concursos/2027/27_RED_MED/?concurso=27_resid_Med",
+    "url": "https://www.upenet.com.br/concursos/2027/27_RED_MED/Edital-e-Anexos/ANEXO III - PROGRAMAS DA PROVA ESCRITA RESIDÊNCIA MÉDICA.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 27,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-pe",
+    "pagina": "https://www.upenet.com.br/concursos/2027/27_RED_MED/?concurso=27_resid_Med",
+    "url": "https://www.upenet.com.br/concursos/2027/27_RED_MED/Edital-e-Anexos/EDITAL RESIDÊNCIA MÉDICA-SUS-PE 2027 - PUBLICAÇÃO.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 28,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "amp-pr",
+    "pagina": "https://ucamp.org.br/residencia-medica",
+    "url": "https://ucamp.org.br/residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 29,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "amp-pr",
+    "pagina": "https://ucamp.org.br/residencia-medica",
+    "url": "https://ucamp.org.br/pdf/GABARITOS_OFICIAL_2026.pdf",
+    "sinal": "gabarito",
+    "versao": "43e711d2f4fcf3ea160c",
+    "seq": 30,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "psu-go",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/detalhes-do-processo/gabarito-preliminar-de-prova--psu-go-2027/2420",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 31,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "psu-go",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/sobre-aremg",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 32,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "psu-go",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/noticia/6-webinario-aremg--teste-do-progresso-em-programas-de-residencia-medica/116",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 33,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cerem-am",
+    "pagina": "https://cermam.com.br/acompanhamento-editais/",
+    "url": "https://cermam.com.br/wp-content/uploads/2026/11/Anexos-Edital-001-2027-PSURM-AREMAM-versao-final.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 34,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcrp",
+    "pagina": "https://extranet2.hcrp.usp.br/novorh/ListaArquivos.aspx?area=6&edital=3650&s=3",
+    "url": "https://extranet2.hcrp.usp.br/novorh/ListaArquivos.aspx?s=3&edital=3650&area=4",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 35,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcrp",
+    "pagina": "https://extranet2.hcrp.usp.br/novorh/ListaArquivos.aspx?area=6&edital=3650&s=3",
+    "url": "https://extranet2.hcrp.usp.br/novorh/ListaArquivos.aspx?s=3&edital=3650&area=5",
+    "sinal": "gabarito",
+    "versao": "",
+    "seq": 36,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcrp",
+    "pagina": "https://extranet2.hcrp.usp.br/novorh/ListaArquivos.aspx?area=6&edital=3650&s=3",
+    "url": "https://extranet2.hcrp.usp.br/novorh/ListaArquivos.aspx?s=3&edital=3650&area=17",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 37,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcrp",
+    "pagina": "https://extranet2.hcrp.usp.br/novorh/ListaArquivos.aspx?s=3&edital=3650&area=4",
+    "url": "https://extranet2.hcrp.usp.br/novorh/arquivos/3650/E3650701820261120130009.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 38,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hcrp",
+    "pagina": "https://extranet2.hcrp.usp.br/novorh/ListaArquivos.aspx?s=3&edital=3650&area=5",
+    "url": "https://extranet2.hcrp.usp.br/novorh/arquivos/3650/E3650P17AFU20112026200042.pdf",
+    "sinal": "gabarito",
+    "versao": "77ea3d8857bfac47caa7",
+    "seq": 39,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famema",
+    "pagina": "https://www.famema.br/pos-graduacao-lato-sensu/residencia-medica/",
+    "url": "https://www.famema.br/pos-graduacao-lato-sensu/residencia-medica/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 40,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famema",
+    "pagina": "https://www.famema.br/pos-graduacao-lato-sensu/residencia-medica/",
+    "url": "https://www.famema.br/wp-content/uploads/2026/09/SEI_0122575211_FAMEMA_Edital_45.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 41,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/images/documentos2017/COREME/COREME-Regimento-interno.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 42,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 43,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Acesso-Direto-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "e5242d934808a23bc670",
+    "seq": 44,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/US-em-GO-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "4a8984d4ef358fcd5a8b",
+    "seq": 45,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/TMO-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "30a191432425b3d29c8a",
+    "seq": 46,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Psiquiatria-da-Infancia-e-Adolescencia-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "25ca43176cf39d77f169",
+    "seq": 47,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Pneumologia-Pediatrica-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "1b2083d743ab9abe6378",
+    "seq": 48,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Neurologia-Pediatrica-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "3c9448df1c4394613537",
+    "seq": 49,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Neonatologia-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "7cef53deb17a8e13d3b9",
+    "seq": 50,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/MFC-Gestao-e-Preceptoria-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "d13baced29c999080389",
+    "seq": 51,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Medicina-Paliativa-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "cf060cb5c651fb95ce86",
+    "seq": 52,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Medicina-Intensiva-Pediatrica-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "e72523a9b6b001d86ddc",
+    "seq": 53,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Medicina-Fetal-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "60a12c54a5a1ea001e5c",
+    "seq": 54,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Mastologia-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "731ac5db65fea11cf429",
+    "seq": 55,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Hemodinamica-e-Cardiologia-Intenvensionista-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "fea0bd50c811cba0a79f",
+    "seq": 56,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Especialidade-Clinica-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "f4c14d38f64e6e98994d",
+    "seq": 57,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Especialidade-Cirurgica-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "ca741b25a2ace73a1954",
+    "seq": 58,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Endoscopia-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "33fa2a76beef8dbd3835",
+    "seq": 59,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Endocrinologia-Pediatrica-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "ac3c7f726e5d92864ace",
+    "seq": 60,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Emergencia-Pediatrica-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "b2b706932e01bf73dfca",
+    "seq": 61,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Ecodoppler-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "5c8319abb8a3cbd73ef7",
+    "seq": 62,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Cirurgia-da-Mao-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "b2b3e6c839ccdf1fe2de",
+    "seq": 63,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Cardiologia-Pediatrica-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "fdef96d07547716971de",
+    "seq": 64,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Angiorradio-Endovascular-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "aa816dc641cc052876be",
+    "seq": 65,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Alergia-e-Imunologia-Pediatrica-Gabarito.pdf",
+    "sinal": "gabarito",
+    "versao": "c03b28a99d21b48e5afd",
+    "seq": 66,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Comunicado_-Datas-e-Horarios-das-Provas-_ESPECIALIDADES.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 67,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Comunicado_-Datas-e-Horarios-das-Provas-ACESSO-DIRETO.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 68,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/11/Analise-do-Recurso-sobre-condicoes-Especiais-para-realizacao-a-prova-Acesso-Direto.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 69,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/09/Retificacao_Edital-033_2026_-Residencia-Medica-2027_FAMERP_Cirurgia-da-Mao_Especialidades.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 70,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/09/Publicacao-EDITAL-G.D.G.-No-033-DE-26-DE-AGOSTO-DE-2026.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 71,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/09/Publicacao-Edital-G.D.G.-no-032-de-26-de-agosto-de-2026.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 72,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/?utm_source=Rodape&utm_medium=sessao-rodape-ensino&utm_campaign=COREME",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 73,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/coordenacao-da-coreme/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 74,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/inscricao-coreme-estagio-profissional-fellowship-2027/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 75,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/inscricao-processo-seletivo-da-residencia-medica-vagas-remanescentes/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 76,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 77,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 78,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 79,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 80,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 81,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 82,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/maternidade-carmela-dutra-mcd/residencia-medica-mcd",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 83,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/assistencia-farmaceutica-diaf/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 84,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/aps/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 85,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/conselhos-e-comissoes/conselho-estadual-de-saude-ces/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 86,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/conselhos-e-comissoes/comissaointergestores-bipartite-cib/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 87,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/servicos/conselhos-e-comissoes/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 88,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/organizacoes-sociais/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 89,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/servicos/regulacao/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 90,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/superintendencia-de-urgencia-e-emergencia-sue-main/pt/servicos/concursos-e-selecoes/processos-seletivos-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 91,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 92,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 93,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses/programas-de-residencia-medica-unidades-da-ses-2026/download",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 94,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses/programas-de-residencia-medica-ses-sc-2025/download",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 95,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses/programas-de-residencia-medica-unidades-da-ses-2023/download",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 96,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses/programas-de-residencia-medica-unidades-da-ses-2022/download",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 97,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses/programas-de-residencia-medica-unidades-da-ses-2021/download",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 98,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses/programas-de-residencia-medica-unidades-da-ses-2020/download",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 99,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses/programas-de-residencia-medica-unidades-da-ses-2019/download",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 100,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/assistencia-farmaceutica-diaf/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 101,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/aps/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 102,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/conselhos-e-comissoes/conselho-estadual-de-saude-ces/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 103,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/conselhos-e-comissoes/comissaointergestores-bipartite-cib/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 104,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/servicos/conselhos-e-comissoes/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 105,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/organizacoes-sociais/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 106,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/servicos/regulacao/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 107,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/superintendencia-de-urgencia-e-emergencia-sue-main/pt/servicos/residencias-em-saude/residencia-medica/programas-de-residencia-medica-unidades-da-ses",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 108,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 109,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica?task=editcategory&cid[0]=1701&return=aHR0cHM6Ly9zYXVkZS5zYy5nb3YuYnIvaW5kZXgucGhwL3B0L3NlcnZpY29zL3Jlc2lkZW5jaWFzLWVtLXNhdWRlL3Jlc2lkZW5jaWEtbWVkaWNhL3ByZWNlcHRvcmlhLXJlc2lkZW5jaWEtbWVkaWNh",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 110,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica?task=editcategory&cid[0]=1195&return=aHR0cHM6Ly9zYXVkZS5zYy5nb3YuYnIvaW5kZXgucGhwL3B0L3NlcnZpY29zL3Jlc2lkZW5jaWFzLWVtLXNhdWRlL3Jlc2lkZW5jaWEtbWVkaWNhL3ByZWNlcHRvcmlhLXJlc2lkZW5jaWEtbWVkaWNh",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 111,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica?task=editcategory&cid[0]=1159&return=aHR0cHM6Ly9zYXVkZS5zYy5nb3YuYnIvaW5kZXgucGhwL3B0L3NlcnZpY29zL3Jlc2lkZW5jaWFzLWVtLXNhdWRlL3Jlc2lkZW5jaWEtbWVkaWNhL3ByZWNlcHRvcmlhLXJlc2lkZW5jaWEtbWVkaWNh",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 112,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica?task=editcategory&cid[0]=1158&return=aHR0cHM6Ly9zYXVkZS5zYy5nb3YuYnIvaW5kZXgucGhwL3B0L3NlcnZpY29zL3Jlc2lkZW5jaWFzLWVtLXNhdWRlL3Jlc2lkZW5jaWEtbWVkaWNhL3ByZWNlcHRvcmlhLXJlc2lkZW5jaWEtbWVkaWNh",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 113,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica?task=editcategory&cid[0]=1157&return=aHR0cHM6Ly9zYXVkZS5zYy5nb3YuYnIvaW5kZXgucGhwL3B0L3NlcnZpY29zL3Jlc2lkZW5jaWFzLWVtLXNhdWRlL3Jlc2lkZW5jaWEtbWVkaWNhL3ByZWNlcHRvcmlhLXJlc2lkZW5jaWEtbWVkaWNh",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 114,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica?task=editcategory&cid[0]=1156&return=aHR0cHM6Ly9zYXVkZS5zYy5nb3YuYnIvaW5kZXgucGhwL3B0L3NlcnZpY29zL3Jlc2lkZW5jaWFzLWVtLXNhdWRlL3Jlc2lkZW5jaWEtbWVkaWNhL3ByZWNlcHRvcmlhLXJlc2lkZW5jaWEtbWVkaWNh",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 115,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica?task=editcategory&cid[0]=1155&return=aHR0cHM6Ly9zYXVkZS5zYy5nb3YuYnIvaW5kZXgucGhwL3B0L3NlcnZpY29zL3Jlc2lkZW5jaWFzLWVtLXNhdWRlL3Jlc2lkZW5jaWEtbWVkaWNhL3ByZWNlcHRvcmlhLXJlc2lkZW5jaWEtbWVkaWNh",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 116,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica?task=editcategory&cid[0]=1154&return=aHR0cHM6Ly9zYXVkZS5zYy5nb3YuYnIvaW5kZXgucGhwL3B0L3NlcnZpY29zL3Jlc2lkZW5jaWFzLWVtLXNhdWRlL3Jlc2lkZW5jaWEtbWVkaWNhL3ByZWNlcHRvcmlhLXJlc2lkZW5jaWEtbWVkaWNh",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 117,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica?task=editcategory&cid[0]=1153&return=aHR0cHM6Ly9zYXVkZS5zYy5nb3YuYnIvaW5kZXgucGhwL3B0L3NlcnZpY29zL3Jlc2lkZW5jaWFzLWVtLXNhdWRlL3Jlc2lkZW5jaWEtbWVkaWNhL3ByZWNlcHRvcmlhLXJlc2lkZW5jaWEtbWVkaWNh",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 118,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica?task=editcategory&cid[0]=1152&return=aHR0cHM6Ly9zYXVkZS5zYy5nb3YuYnIvaW5kZXgucGhwL3B0L3NlcnZpY29zL3Jlc2lkZW5jaWFzLWVtLXNhdWRlL3Jlc2lkZW5jaWEtbWVkaWNhL3ByZWNlcHRvcmlhLXJlc2lkZW5jaWEtbWVkaWNh",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 119,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica?task=editcategory&cid[0]=1151&return=aHR0cHM6Ly9zYXVkZS5zYy5nb3YuYnIvaW5kZXgucGhwL3B0L3NlcnZpY29zL3Jlc2lkZW5jaWFzLWVtLXNhdWRlL3Jlc2lkZW5jaWEtbWVkaWNhL3ByZWNlcHRvcmlhLXJlc2lkZW5jaWEtbWVkaWNh",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 120,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/assistencia-farmaceutica-diaf/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 121,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/aps/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 122,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/conselhos-e-comissoes/conselho-estadual-de-saude-ces/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 123,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/conselhos-e-comissoes/comissaointergestores-bipartite-cib/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 124,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/servicos/conselhos-e-comissoes/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 125,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/organizacoes-sociais/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 126,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/servicos/regulacao/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 127,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/superintendencia-de-urgencia-e-emergencia-sue-main/pt/servicos/residencias-em-saude/residencia-medica/preceptoria-residencia-medica",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 128,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 129,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos/caderno-tecnico-de-projetos-versao-1-0/download",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 130,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos/caderno-de-apresentacao-projetos-em-bim/download",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 131,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/assistencia-farmaceutica-diaf/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 132,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/aps/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 133,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/conselhos-e-comissoes/conselho-estadual-de-saude-ces/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 134,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/conselhos-e-comissoes/comissaointergestores-bipartite-cib/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 135,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "url": "https://saude.sc.gov.br/index.php/servicos/conselhos-e-comissoes/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 136,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/organizacoes-sociais/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 137,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "url": "https://saude.sc.gov.br/index.php/servicos/regulacao/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 138,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "ses-sc",
+    "pagina": "https://saude.sc.gov.br/index.php/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "url": "https://saude.sc.gov.br/index.php/pt/servicos/superintendencia-de-urgencia-e-emergencia-sue-main/pt/servicos/projetos-e-obras-orientacoes/cadernos",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 139,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/ENFERMAGEM-PRMEIRA-FASE-publicacao.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 140,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/ENFERMAGEM-NOV-2026-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "433b086c72b46f0b1d48",
+    "seq": 141,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/ENFERMAGEM-NOV-2026-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 142,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/ENFERMAGEM-DEZ-2025-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "972d84e191148bfb6338",
+    "seq": 143,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/ENFERMAGEM-DEZ-2025-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 144,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/12/ENFERMAGEM-DEZ-2024-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "41295af1923284ddf07a",
+    "seq": 145,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/12/ENFERMAGEM-DEZ-2024-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 146,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/pos-graduacao/editais/2024/Edital-050-2024.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 147,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/11/ENFERMAGEM-GABARITO-PROVISORIO-NOV-20231.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 148,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/FARMACIA-PRIMEIRA-FASE-NOTAS-PUBLICACAO-1.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 149,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/FARMACIA-NOV-2026-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "c4b840efce54d35c20f3",
+    "seq": 150,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/FARMACIA-NOV-2026-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 151,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/EDITAL-COREMU-32-2025-RESULTADO-PROVA-OBJETIVA-FARMACIA.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 152,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/FARMACIA-NOV-2025-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "5d3f6ab00172e77ec43d",
+    "seq": 153,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/FARMACIA-NOV-2025-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 154,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/12/FARMACIA-NOV-2024-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "7b0e7b884cf98d154f0e",
+    "seq": 155,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/12/FARMACIA-NOV-2024-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 156,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/11/FARMACIA-NOV-2023-GABARITO-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "fa89272dcc27e08d124e",
+    "seq": 157,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/11/FARMACIA-GABARITO-PROVISORIO-NOV-20231.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 158,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/FISIOTERAPIA-PRIMEIRA-FASE-NOTAS-1.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 159,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/FISIOTERAPIA-NOV-2026-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "cd096a12352d267f0293",
+    "seq": 160,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/FISIOTERAPIA-NOV-2026-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 161,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/EDITAL-COREMU-34-2025-RESULTADO-PROVA-OBJETIVA-FISIOTERAPIA.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 162,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/FISIOTERAPIA-NOV-2025-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "e5023e7b56a3b5c0b29e",
+    "seq": 163,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/FISIOTERAPIA-NOV-2025-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 164,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/12/FISIOTERAPIA-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "238e839da285aa946846",
+    "seq": 165,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/12/FISIOTERAPIA-NOV-2024-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 166,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/11/FISIOTERAPIA-NOV-2023-GABARITO-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "5668ecfdfe78978e1782",
+    "seq": 167,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/11/FISIOTERAPIA-GABARITO-PROVISORIO-NOV-20231.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 168,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/ODONTOLOGIA-PRIMEIRA-FASE-COM-NOTAS-PUBLICACAO.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 169,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/ODONTOLOGIA-NOV-2026-LINGUA-INGLESA-RADIOLOGIA-PROVISORIO.doc",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 170,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/ODONTOLOGIA-NOV-2026-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 171,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/CTBMF-DEZ-2025-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "309b91b1996ada5e2103",
+    "seq": 172,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/CTBMF-DEZ-2025-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 173,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/12/ODONTOLOGIA-DEZEMBRO-2024-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "b9cd39a7828af26488d3",
+    "seq": 174,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/12/ODONTOLOGIA-DEZEMBRO-2024-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 175,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/11/ODONTO-HU-CTBMF-NOV-2023-GABARITO-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "c8528e0d57be234d8b4b",
+    "seq": 176,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/11/ODONTO-HU-CTBMF-GABARITO-PROVISORIO-NOV-20231.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 177,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/10/EDITAL-COREME-RM0024-2026-RETIFICACAO-ACOES-AFIRMATIVAS-2.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 178,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/09/EDITAL-COREME-RM023-2026-DISTRIBUICAO-DAS-VAGAS.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 179,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/09/EDITAL-COREME-RM022-2026-RETIFICACAO-RM.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 180,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/09/EDITAL-COREME-RM-021-2026-RECURSOS-ACOES-AFIRMATIVAS.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 181,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/09/EDITAL-COREME-RM-020-2026-RESULTADO_ACOES_AFIRMATIVAS-MEDICINA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 182,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/08/EDITAL-COREME-RM018-2026-RESULTADO-DO-SORTEIO-RESID.-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 183,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/07/EDITAL-COREME-RM014-2026-RETIFICACAO-RM.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 184,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/07/Edital-COREME-No-RM12_2026_RESIDENCIA-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 185,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/08/EDITAL-RM019-2026-RESID.-MEDICA-set_2026-Segunda-convocacao.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 186,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/08/EDITAL-RM017-2026-RESID.-MEDICA-set_2026-primeira-convocacao.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 187,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/08/FORMULARIOS-DE-MATRICULA-RESIDENCIA-MEDICA-2026.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 188,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/08/GABRITOS-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "17707da75a8a9c1da045",
+    "seq": 189,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/08/CURRICULO-RESIDENCIA-MEDICA-RECURSO.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 190,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/07/EDITAL-COREME-RM013-2026-PRORROGACAO-RM-setembro.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 191,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/06/EDITAL-COREME-RM010-2026-COMPLEMENTAR-INFECTOLOGIA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 192,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/06/Edital-COREME-No-RM009_2026_RESIDENCIA-MEDICA-SELECAO-SETEMBRO-2026.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 193,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/03/EDITAL-COREME-RM008-2026-PRORROGACAO-II-RM.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 194,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/03/EDITAL-COREME-RM007-2026-PRORROGACAO-RM.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 195,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/03/EDITAL-COREME-RM006-2026-RETIFICACAO-RM.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 196,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/02/EDITAL-COREME-RM004_2026-VAGAS-REMANESCENTES-RESIDENCIA-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 197,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/03/EDITAL-COREME-RM05-2026-COMPLEMENTAR-TRANSPLANTE-DE-CORNEA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 198,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/02/EDITAL-RM003-2026-RESIDENCIA-MEDICA-QUARTA-CONVOCACAO.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 199,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/02/EDITAL-RM002-2026-RESIDENCIA-MEDICA-TERCEIRA-CONVOCACAO.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 200,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/12/FORMULARIOS-DE-MATRICULA-RESIDENCIA-MEDICA-2026.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 201,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/02/EDITAL-RM018-2026-RESIDENCIA-MEDICA-SEGUNDA-CONVOCACAO.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 202,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/12/TERMO-DE-CANCELAMENTO-DE-MATRICULADE-RESIDENCIA-MEDICINA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 203,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/12/EDITAL-RM017-2025-RESIDENCIA-MEDICA-primeira-convocacao.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 204,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/12/EDITAL-COREME-RM0015-2025-COMPLEMENTAR-VAGAS-ACOES-AFIRMATIVAS.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 205,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/12/EDITAL-COREME-RM014-2025-NOVO-CRONOGRAMA-RESIDENCIA-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 206,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/09/EDITAL-COREME-RM010-2025-DISTRIBUICAO-DAS-VAGAS-MEDICINA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 207,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/09/EDITAL-RM09-2025-RESULTADO-RECURSOS-ACOES-AFIRMATIVAS-MEDICINA-mesclado-1.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 208,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/09/EDITAL-RM08-2025-RESULTADO-ACOES-AFIRMATIVAS-MEDICINA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 209,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/09/EDITAL-COREME-RM007-2025-RETIFICACAO-RM.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 210,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/09/EDITAL-COREME-RM006-2025-RETIFICACAO-RM.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 211,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/08/Edital-COREME-No-RM003_2025_RESIDENCIA-MEDICA-SORTEIO.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 212,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/08/EDITAL-COREME-RM002-2025-COMPLEMENTAR-CIR.-TORACICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 213,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/07/Edital-COREME-RM001-2025_RESIDENCIA-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 214,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/03/EDITAL-COREME-RM015_2025-CONVOCACAO-MATRICULA-MEDICINA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 215,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/03/Formulario-Recurso-PROVA-OBJETIVA-MARCO-2025.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 216,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/03/EDITAL-COREME-012_2024-COMPLEMENTAR-RESIDENCIA-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 217,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/02/EDITAL-COREME-RM011_2025-VAGAS-REMANESCENTES-RESIDENCIA-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 218,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/02/EDITAL-COREME-RM010_2025-4a-CONVOCACAO-MEDICINA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 219,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/02/EDITAL-COREME-RM009_2025-3a-CONVOCACAO-MEDICINA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 220,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/02/EDITAL-COREME-RM007-2025-RETIFICACAO-CLASSIFICACAO-RESIDENCIA-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 221,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/02/EDITAL-COREME-06_2025-1a-CONVOCACAO-MEDICINA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 222,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/02/TERMO-DE-CANCELAMENTO-DE-MATRICULADE-RESIDENCIA-MEDICINA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 223,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/02/FORMULARIOS-DE-MATRICULA-RESIDENCIA-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 224,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/01/ACOES-AFIRMATIVAS-RESULTADO-RECURSO-MEDICINA-2025.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 225,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/01/ACOES-AFIRMATIVAS-RESULTADO-FINAL-MEDICINA-2025.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 226,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/01/EDITAL-COREME-RM007-2025.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 227,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/12/ANEXO_I_edital_005_2024.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 228,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/12/ANEXO-II-EDITAL-COREME-RM005_2024.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 229,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/11/EDITAL-COREME-RM002-2024-RETIFICACAO-RESIDENCIA-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 230,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/11/Edital-COREME-No-RM001_2024_RESIDENCIA-MEDICA-1.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 231,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/10/EDITAL-PROPPG-048_2024-DPG-DAM-2024-_-CONVOCACAO-PARA-ENTREVISTA-RESIDENCIA-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 232,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/03/FORMULARIOS-DE-MATRICULA-RESIDENCIA-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 233,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/03/FORMULARIO-RECURSO-PROVA-OBJETIVA-OU-DISSERTATIVA-MARCO-2024.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 234,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/12/RESIDHU-EDITAL-046-2023-PRIMEIRA-CONVOCACAO-RESIDENCIA-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 235,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/12/RESIDHU-FORMULARIOS-DE-MATRICULA-RESIDENCIA-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 236,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/11/RETIFICACAO-CONVOCACAO-PARA-SEGUNDA-FASE-RESID.-MEDICA-CIR.-PEDIATRICA-NOV-23.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 237,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/11/Orientacao_envio_do_curriculo_-_Residencia_medica.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 238,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/11/NOTAS-DA-PROVA-OJTEIVA-RESIDENCIA-MEDICA.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 239,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/ODONTOLOGIA-NOV-2026-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "da5fceb136b330bcdec4",
+    "seq": 240,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/03/GABARITO-PROVISORIO-2026-ODONTOLOGIA-ESTOMATOLOGIA.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 241,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/12/PROTESE-DENTARIA-PROVA-ESPECIFICA-2025-GABARITO-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "e888d302202fb4fbcbea",
+    "seq": 242,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/DENTISTICA-2025-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "11fc41cade7bf7ab724f",
+    "seq": 243,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/PERIODONTIA-PROVA-ESPECIFICA-2025-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "6073c627cae4b52a7986",
+    "seq": 244,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/RADIOLOGIA-PROVA-ESPECIFICA-2025-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "757bc2a034f80cd02bc3",
+    "seq": 245,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/ODONTOLOGIA-DEZ-2025-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "fde7f6eef076d40a4d73",
+    "seq": 246,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/DENTISTICA-PROVA-ESPECIFICA-2025-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 247,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/PERIODONTIA-PROVA-ESPECIFICA-2025-PROVISORIO-E-RESPOSTAS-ESPERADAS.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 248,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/RADIOLOGIA-PROVA-ESPECIFICA-2025-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 249,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/ODONTOLOGIA-DEZ-2025-PROVISORIO.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 250,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/MULTIPROIFSSIONAIS-PRIMEIRA-FASE-NOTAS-1.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 251,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/MULTIPROFISSIONAL-NOV-2026-definitivo.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "fec4a393e822a4ca4c20",
+    "seq": 252,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/SAUDE-DA-MULHER-NOV-2026-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 253,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/SAUDE-DA-FAMILIA-NOV-2026-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 254,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/EDITAL-COREMU-36-2025-RESULTADO-PROVA-OBJETIVA-SAUDE-DA-FAMILIA.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 255,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/Gabarito_Definitivo_RMSF_2026.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "74caec796b139dbde577",
+    "seq": 256,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/SAUDE-DA-FAMILIA-NOV-2025-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 257,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/EDITAL-COREMU-R037-2025-RESULTADO-PROVA-OBJETIVA-SAUDE-DA-MULHER.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 258,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/SAUDE-DA-MULHER-NOV-2025-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "132fb73c4ecd5e3ad1be",
+    "seq": 259,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/11/SAUDE-DA-MULHER-NOV-2025-PROVISORIO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 260,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/12/MULTIPROFISSIONAL-SAUDE-DA-FAMILIA-DEFINITiVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "e6141d6d4086e3a1988f",
+    "seq": 261,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/12/MULTIPROFISSIONAL-SAUDE-DA-FAMILIA-PROVISORIO-DEZ-2024.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 262,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/11/MULTIPROFISSIONAL-SAUDE-DA-FAMILIA-GABARITO-PROVISORIO-NOV-20231.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 263,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/12/SAUDE-DA-MULHER-GABARITO-DEFINITIVO-DEZ-2024.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "459ebbd925cfdf947f37",
+    "seq": 264,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2024/12/SAUDE-DA-MULHER-GABARITO-PROVISORIO-DEZ-2024.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 265,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/11/SAUDE-DA-MULHER-GABARITO-DEFINITIVO-NOV-2023.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "8a2e2d2ed444116c71fd",
+    "seq": 266,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/11/SAUDE-DA-MULHER-GABARITO-PROVISORIO-NOV-2023.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 267,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/GABARITO-RETIFICADO-PROVA-TEORICA-2027-CMCGA.pdf",
+    "sinal": "gabarito",
+    "versao": "3b316d4219445da79bcc",
+    "seq": 268,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/GABARITOS-PROVA-TEORICA-2027-Areas-de-Animais-de-Companhia-RETIFICADO.pdf",
+    "sinal": "gabarito",
+    "versao": "6e89380f7bd008e3fbea",
+    "seq": 269,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/GABARITO-PROVA-TEORICA-30.11.2026-MP.pdf",
+    "sinal": "gabarito",
+    "versao": "e4762cd12adcdaa781c9",
+    "seq": 270,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/GABARITOS-PROVA-TEORICA-2027-GRANDES.pdf",
+    "sinal": "gabarito",
+    "versao": "bb0008418f534c4e99b2",
+    "seq": 271,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/GABARITOS-PROVA-TEORICA-29.11.2027.pdf",
+    "sinal": "gabarito",
+    "versao": "43e2cdd5446111edd6ca",
+    "seq": 272,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/GABARITO-PROVA-TEORICA-MI-e-SP-RETIFICADO-2027.pdf",
+    "sinal": "gabarito",
+    "versao": "e52eb82acceb319e5b59",
+    "seq": 273,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/GABARITOS-PROVA-TEORICA-MI-e-SP-2027-publicar.pdf",
+    "sinal": "gabarito",
+    "versao": "e3e83cd7a2218e1871ea",
+    "seq": 274,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/11/PROVA-ENSALAMENTO-2026.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 275,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/08/Edital-COREMU-RV-004_2026-Oferta-de-vagas-2027-.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 276,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/02/EDITALCOREMU-RV002-2026-Med-Vet-Remanescentes.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 277,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/02/PROVA-ENSALAMENTO-2026-VET.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 278,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/10/RV0032025.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 279,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2025/12/PROVA-ENSALAMENTO-2026.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 280,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/pos-graduacao/editais/2024/Edital-RV001-2024.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 281,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/pos-graduacao/editais/2024/Edital-006-2024.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 282,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2023/10/Edital-044-2023.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 283,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2025/08/NOR.DEPQI-COREME.002-Avaliacao-do-medico-residente-e-do-programa-de-residencia-medica-v-2.1.0-1.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 284,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2025/08/NOR.DEPQI-COREME.003-Criterios-para-preceptor-medico-e-hora-preceptoria-v-1.3.0.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 285,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2024/05/NOR.DEPQI-COREME.001-Norma-de-Solicitacao-de-Estagio-Opcional-Area-Medica.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 286,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2026/05/PTC.DEPQI-COREME.001-Conducao-de-residentes-com-sinais-de-sofrimento-psiquico-ou-problemas-de-saude-mental.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 287,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2025/09/NOTA-PRELIMINAR-PROVA-TEORICA-1.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 288,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2025/09/GABARITO-DEFINITIVO-CIRURGIA-GERAL.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "5e442f37212feb9061d0",
+    "seq": 289,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2025/09/RESULTADO-DOS-RECURSOS-1.pdf",
+    "sinal": "gabarito",
+    "versao": "0b89144a594e391212d7",
+    "seq": 290,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2025/09/GABARITO-PRELIMINAR-2.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 291,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2025/09/GABARITO-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "04ba0154388d782ff2fd",
+    "seq": 292,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2025/09/GABARITO-PRELIMINAR-1.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 293,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2025/03/RETIFICACAO-DA-NOTA-PROVA-TEORICA.pdf",
+    "sinal": "retificacao",
+    "versao": "27537d4e8ee9d680ff26",
+    "seq": 294,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2025/03/NOTA-PROVA-TEORICA-1.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 295,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2025/03/Gabarito-Definitivo-.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "7e95f730e704ef7e5146",
+    "seq": 296,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2025/03/Gabarito-Preliminar_Medica.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 297,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2024/09/EDITAL-RESIDENCIA-MEDICA.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 298,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2024/03/GABARITO-DEFINITIVO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "8a614e1942dce444a883",
+    "seq": 299,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2024/03/GABARITO-PRELIMINAR.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 300,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2024/03/GABARITO-PRELIMINAR-R3-DE-CIRURGIA-GERAL.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 301,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2024/03/GABARITO.pdf",
+    "sinal": "gabarito",
+    "versao": "c3cc22f2822a9f5753ef",
+    "seq": 302,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2023/09/EDITAL-RESIDENCIA-MEDICA-2024df.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 303,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "hrms",
+    "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
+    "url": "https://www.hospitalregional.ms.gov.br/wp-content/uploads/2026/03/REGIMENTO.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 304,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/09/Edital-de-Inscricao-019-2026-Residencia-Medica-2027-2a-Retificacao.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 305,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/07/Minuta-Adendo-Edital-019-2026-Residencia-Medica.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 306,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/07/Edital-de-Inscricao-019-2026-Residencia-Medica-2027-1a-Retificacao.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 307,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/07/Edital-de-Inscricao-019-2026-Residencia-Medica-2027.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 308,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-ACESSO-DIRETO_MEDICINA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "330e90d18a13a9a53db9",
+    "seq": 309,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-CIRURGIA-GERAL-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "1cd8dcf17643107579b1",
+    "seq": 310,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-CLINICA-MEDICA-Residencia-e-Especializacao-2027-2.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "9d2fd44af61d96ed888b",
+    "seq": 311,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-CLINICA-MEDICA-E-CIRURGIA-GERAL-Residencia-e-Especializacao-2027-3.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "671076c9f577d0c960b8",
+    "seq": 312,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-CLINICA-MEDICA-E-CIRURGIA-GERAL-Residencia-e-Especializacao-2027-1.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "6066f814fe7d0967f586",
+    "seq": 313,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-MEDICINA-PALIATIVA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "9d95732e8512cbb8e1a4",
+    "seq": 314,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/09/GABARITO-PRELIMINAR-ACESSO-DIRETO_MEDICINA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 315,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/09/GABARITO-PRELIMINAR-CIRURGIA-GERAL-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 316,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/09/GABARITO-PRELIMINAR-CLINICA-MEDICA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 317,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/09/GABARITO-PRELIMINAR-CLINICA-MEDICA-E-CIRURGIA-GERAL-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 318,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/09/GABARITO-PRELIMINAR-MEDICINA-PALIATIVA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 319,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/07/Edital-de-Matricula-Residencia-Medica-AEP-COMG-2027.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 320,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/07/Edital-de-Matricula-Residencia-Medica-do-HUCM-2027.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 321,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/07/Edital-de-Matricula-Residencia-Medica-do-Biocor-Instituto-2027.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 322,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-ACESSO-DIRETO_FISIOTERAPIA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "39e2619968f40e948472",
+    "seq": 323,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-ACESSO-DIRETO_MEDICINA-Residencia-e-Especializacao-2027-1.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "10f5a2da6159c90057c9",
+    "seq": 324,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-CIRURGIA-GERAL-Residencia-e-Especializacao-2027-1.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "b017061582336311dbc6",
+    "seq": 325,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-CLINICA-MEDICA-Residencia-e-Especializacao-2027-1.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "eb88b7d5bf6f4ab2afd2",
+    "seq": 326,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-CLINICA-MEDICA-E-CIRURGIA-GERAL-Residencia-e-Especializacao-2027-2.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "2417d98306a684fbdaa7",
+    "seq": 327,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-NEUROLOGIA-E-PEDIATRIA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "e2e4e7db61b37901a427",
+    "seq": 328,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/07/GABARITO-PRELIMINAR-ACESSO-DIRETO_FISIOTERAPIA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 329,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/07/GABARITO-PRELIMINAR-NEUROLOGIA-E-PEDIATRIA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 330,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-ARRITMIA-CARDIACA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "529a2e338bd2c62c39e9",
+    "seq": 331,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-ORTOPEDIA-E-TRAUMATOLOGIA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "89ff07389faaab08fd36",
+    "seq": 332,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-OFTALMOLOGIA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "bb6cc4be4b840ac68492",
+    "seq": 333,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/10/GABARITO-DEFINITIVO-UROLOGIA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "558d03adfa0633b67a77",
+    "seq": 334,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/07/GABARITO-PRELIMINAR-ARRITMIA-CARDIACA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 335,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/07/GABARITO-PRELIMINAR-ORTOPEDIA-E-TRAUMATOLOGIA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 336,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/07/GABARITO-PRELIMINAR-OFTALMOLOGIA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 337,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "cmmg",
+    "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
+    "url": "https://residencia.cmmg.edu.br/wp-content/uploads/2026/07/GABARITO-PRELIMINAR-UROLOGIA-Residencia-e-Especializacao-2027.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 338,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "emescam",
+    "pagina": "https://emescam.br/candidato/residencia-medica/residencia-medica-gabaritos/",
+    "url": "https://emescam.br/candidato/residencia-medica/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 339,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "pequeno-principe",
+    "pagina": "https://pequenoprincipe.org.br/profissionais-da-saude/residencias/residencia-medica/",
+    "url": "https://pequenoprincipe.org.br/profissionais-da-saude/residencias/residencia-medica/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 340,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "erasto",
+    "pagina": "https://erastogaertner.com.br/residencia-medica-2026-27-217/",
+    "url": "https://erastogaertner.com.br/residencia-medica-2026-2027-220/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 341,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "erasto",
+    "pagina": "https://erastogaertner.com.br/residencia-medica-2026-2027-220/",
+    "url": "https://erastogaertner.com.br/wp-content/uploads/2026/11/Gabaritos.pdf",
+    "sinal": "gabarito",
+    "versao": "51f15953b7e422ff573a",
+    "seq": 342,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  },
+  {
+    "fonte": "erasto",
+    "pagina": "https://erastogaertner.com.br/residencia-medica-2026-2027-220/",
+    "url": "https://erastogaertner.com.br/residencia-medica-2026-27-217/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 343,
+    "vistoEm": "2026-12-02T23:34:52+00:00"
+  }
+]
