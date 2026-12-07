@@ -3259,5 +3259,284 @@
     "versao": "",
     "seq": 358,
     "vistoEm": "2026-12-02T23:37:04+00:00"
+  },
+  {
+    "fonte": "enare",
+    "pagina": "https://enare2026.conhecimento.fgv.br/",
+    "url": "https://enare2026.conhecimento.fgv.br/provas/",
+    "sinal": "gabarito",
+    "versao": "",
+    "seq": 359,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica/",
+    "url": "https://www.fuvest.br/residencia-medica-fmusp-fuvest-divulga-gabarito-da-prova-em-07-12/",
+    "sinal": "gabarito",
+    "versao": "",
+    "seq": 360,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica/",
+    "url": "https://www.fuvest.br/residencia-medica-fmusp-fuvest-divulga-enunciados-da-prova-da-1a-fase/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 361,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica/",
+    "url": "https://www.fuvest.br/residencia-medica-provas-gabarito/",
+    "sinal": "gabarito",
+    "versao": "",
+    "seq": 362,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "usp-sp",
+    "pagina": "https://www.fuvest.br/residencia-medica-fmusp-fuvest-divulga-gabarito-da-prova-em-07-12/",
+    "url": "https://www.fuvest.br/fuvest-2027-caderno-de-prova-do-primeiro-dia-ja-esta-disponivel-no-site/",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 363,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "unicamp",
+    "pagina": "https://portal.fcm.unicamp.br/provas-disponibilizadas-2027/",
+    "url": "https://portal.fcm.unicamp.br/residencias-em-saude/residencia-medica/",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 364,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "psu-mg",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/detalhes-do-processo/cronograma--processo-de-heteroidentificacao-psu-mg-2027/2424",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 365,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "psu-go",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/detalhes-do-processo/cronograma--processo-de-heteroidentificacao-psu-mg-2027/2424",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 366,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Acesso-Direto.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "84fb2ff95d842b2e7aee",
+    "seq": 367,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Ultrassonografia-em-GO.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "a1188ffee761e00f809d",
+    "seq": 368,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Neurologia-Pediatrica.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "e5d1726cde43970b1362",
+    "seq": 369,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Pneumologia-Pediatrica.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "baea78c0abef987efef8",
+    "seq": 370,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Neonatologia.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "b177a6691cf0af3b1f2b",
+    "seq": 371,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Medicina-Intensiva-Pediatrica.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "3bc9285628d60b620edf",
+    "seq": 372,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Medicina-Fetal.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "8ae2819b2e5a39ba0031",
+    "seq": 373,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Mastologia.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "a387c88da52d80a058a7",
+    "seq": 374,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Hemodinamica.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "8482bb4f2e27de8e9954",
+    "seq": 375,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Especialidade-Clinica.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "f94a046d2b5c1ed00b17",
+    "seq": 376,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Endocrinologia-Pediatrica.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "ac90522a53970c871dfe",
+    "seq": 377,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Emergencia-Pediatrica.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "1d1741380ba600da9762",
+    "seq": 378,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Ecodoppler.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "def78ca76965a8eb9d8f",
+    "seq": 379,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Cardiologia-Pediatrica.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "085218f19e031d1f7b42",
+    "seq": 380,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Angiorradiodiologia.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "1072f95d2afcdabbb186",
+    "seq": 381,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "famerp",
+    "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+    "url": "https://www.famerp.br/wp-content/uploads/2026/12/Gabarito-pos-recursos_Alergia-e-Imunologia-Pediatrica.pdf",
+    "sinal": "possivel-definitivo",
+    "versao": "49456c78166472cf494a",
+    "seq": 382,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "uem",
+    "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/",
+    "url": "https://dmd.uem.br/coreme",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 383,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "uem",
+    "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/",
+    "url": "https://dmd.uem.br/coreme/processo-seletivo/2027/033_concurso_de_residencia_medica_2027.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 384,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "uem",
+    "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/",
+    "url": "https://dmd.uem.br/coreme/processo-seletivo/2027/045_mudanca_em_cronograma_dia_08-12-2026-1.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 385,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "uem",
+    "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/",
+    "url": "https://dmd.uem.br/coreme/processo-seletivo/2027/040_retifica_item-3-1-2-7_edital_033-2026_selecao-2027.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 386,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "uem",
+    "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/",
+    "url": "https://dmd.uem.br/coreme/processo-seletivo/2027/ensalamento-para-publicar.pdf",
+    "sinal": "caderno",
+    "versao": "",
+    "seq": 387,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "uem",
+    "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/",
+    "url": "https://dmd.uem.br/coreme/processo-seletivo/2027/planilha-media-global-do-internato-excel-modelo-coreme.xlsx",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 388,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
+  },
+  {
+    "fonte": "uem",
+    "pagina": "https://dmd.uem.br/coreme",
+    "url": "https://dmd.uem.br/coreme/processo-seletivo/2027",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 389,
+    "vistoEm": "2026-12-07T19:37:16+00:00"
   }
 ]

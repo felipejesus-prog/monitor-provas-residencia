@@ -1,22 +1,24 @@
 {
-  "consulta": "2026-12-02T23:37:04+00:00",
-  "novos": 15,
-  "total": 358,
+  "consulta": "2026-12-07T19:37:16+00:00",
+  "novos": 31,
+  "total": 389,
   "cobertura": [
     {
       "fonte": "enare",
       "paginas": [
         {
           "pagina": "https://www.gov.br/ebserh/pt-br/hospitais-universitarios/enare",
-          "estado": "HTTP 404"
+          "estado": "TimeoutError"
         },
         {
           "pagina": "https://enare2026.conhecimento.fgv.br/",
-          "estado": "URLError"
+          "estado": "links encontrados",
+          "links": 1
         },
         {
           "pagina": "https://enare2026.conhecimento.fgv.br/provas/",
-          "estado": "URLError"
+          "estado": "links encontrados",
+          "links": 1
         },
         {
           "pagina": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos",
@@ -31,27 +33,36 @@
         {
           "pagina": "https://www.fuvest.br/residencia-medica/",
           "estado": "links encontrados",
-          "links": 3
+          "links": 6
         },
         {
           "pagina": "https://www.fuvest.br/residencia-medica-provas-e-gabarito/",
+          "estado": "HTTP 404"
+        },
+        {
+          "pagina": "https://www.fuvest.br/residencia-medica-fmusp-fuvest-divulga-gabarito-da-prova-em-07-12/",
           "estado": "links encontrados",
-          "links": 7
+          "links": 4
+        },
+        {
+          "pagina": "https://www.fuvest.br/residencia-medica-fmusp-fuvest-divulga-enunciados-da-prova-da-1a-fase/",
+          "estado": "links encontrados",
+          "links": 3
         },
         {
           "pagina": "https://www.fuvest.br/residencia-medica-fmusp-fuvest-divulga-locais-das-provas-em-20-11/",
           "estado": "links encontrados",
-          "links": 1
+          "links": 3
         },
         {
           "pagina": "https://www.fuvest.br/residencia-medica-fmusp-inscricoes-prorrogadas-ate-28-10/",
-          "estado": "sem links identificados no HTML",
-          "links": 0
+          "estado": "links encontrados",
+          "links": 2
         },
         {
           "pagina": "https://www.fuvest.br/residencia-medica-fmusp-inscricoes-poderao-ser-feitas-entre-06-e-26-10/",
           "estado": "links encontrados",
-          "links": 1
+          "links": 3
         }
       ]
     },
@@ -64,7 +75,13 @@
         },
         {
           "pagina": "https://portal.fcm.unicamp.br/provas-disponibilizadas-2027/",
-          "estado": "HTTP 429"
+          "estado": "links encontrados",
+          "links": 1
+        },
+        {
+          "pagina": "https://portal.fcm.unicamp.br/residencias-em-saude/residencia-medica/",
+          "estado": "links encontrados",
+          "links": 1
         }
       ]
     },
@@ -176,10 +193,15 @@
         {
           "pagina": "https://www.aremg.org.br/",
           "estado": "links encontrados",
-          "links": 3
+          "links": 4
         },
         {
           "pagina": "https://www.aremg.org.br/detalhes-do-processo/gabarito-preliminar-de-prova--psu-mg-2027/2415",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        },
+        {
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/cronograma--processo-de-heteroidentificacao-psu-mg-2027/2424",
           "estado": "sem links identificados no HTML",
           "links": 0
         },
@@ -268,7 +290,12 @@
         {
           "pagina": "https://www.aremg.org.br/",
           "estado": "links encontrados",
-          "links": 3
+          "links": 4
+        },
+        {
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/cronograma--processo-de-heteroidentificacao-psu-mg-2027/2424",
+          "estado": "sem links identificados no HTML",
+          "links": 0
         },
         {
           "pagina": "https://www.aremg.org.br/sobre-aremg",
@@ -375,7 +402,7 @@
         {
           "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
           "estado": "links encontrados",
-          "links": 36
+          "links": 52
         },
         {
           "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/",
@@ -389,18 +416,15 @@
         },
         {
           "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/coordenacao-da-coreme/",
-          "estado": "links encontrados",
-          "links": 7
+          "estado": "HTTP 503"
         },
         {
           "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/inscricao-coreme-estagio-profissional-fellowship-2027/",
-          "estado": "links encontrados",
-          "links": 7
+          "estado": "HTTP 503"
         },
         {
           "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/inscricao-processo-seletivo-da-residencia-medica-vagas-remanescentes/",
-          "estado": "links encontrados",
-          "links": 7
+          "estado": "HTTP 503"
         }
       ]
     },
@@ -453,7 +477,22 @@
       "paginas": [
         {
           "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/",
-          "estado": "URLError"
+          "estado": "links encontrados",
+          "links": 6
+        },
+        {
+          "pagina": "https://dmd.uem.br/coreme",
+          "estado": "links encontrados",
+          "links": 2
+        },
+        {
+          "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/planilha-media-global-do-internato-excel-modelo-coreme.xlsx",
+          "estado": "documento direto; conferir localmente"
+        },
+        {
+          "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027",
+          "estado": "links encontrados",
+          "links": 6
         }
       ]
     },
@@ -472,8 +511,7 @@
       "paginas": [
         {
           "pagina": "https://nucepe.uespi.br/2026_sel_residencias_uespi_edital_hgv_hilp-2/",
-          "estado": "links encontrados",
-          "links": 1
+          "estado": "URLError"
         }
       ]
     },
