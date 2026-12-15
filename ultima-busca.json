@@ -1,14 +1,14 @@
 {
-  "consulta": "2026-12-07T19:37:16+00:00",
-  "novos": 31,
-  "total": 389,
+  "consulta": "2026-12-15T01:48:06+00:00",
+  "novos": 24,
+  "total": 413,
   "cobertura": [
     {
       "fonte": "enare",
       "paginas": [
         {
           "pagina": "https://www.gov.br/ebserh/pt-br/hospitais-universitarios/enare",
-          "estado": "TimeoutError"
+          "estado": "URLError"
         },
         {
           "pagina": "https://enare2026.conhecimento.fgv.br/",
@@ -22,8 +22,7 @@
         },
         {
           "pagina": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos",
-          "estado": "links encontrados",
-          "links": 1
+          "estado": "URLError"
         }
       ]
     },
@@ -32,37 +31,11 @@
       "paginas": [
         {
           "pagina": "https://www.fuvest.br/residencia-medica/",
-          "estado": "links encontrados",
-          "links": 6
+          "estado": "URLError"
         },
         {
           "pagina": "https://www.fuvest.br/residencia-medica-provas-e-gabarito/",
-          "estado": "HTTP 404"
-        },
-        {
-          "pagina": "https://www.fuvest.br/residencia-medica-fmusp-fuvest-divulga-gabarito-da-prova-em-07-12/",
-          "estado": "links encontrados",
-          "links": 4
-        },
-        {
-          "pagina": "https://www.fuvest.br/residencia-medica-fmusp-fuvest-divulga-enunciados-da-prova-da-1a-fase/",
-          "estado": "links encontrados",
-          "links": 3
-        },
-        {
-          "pagina": "https://www.fuvest.br/residencia-medica-fmusp-fuvest-divulga-locais-das-provas-em-20-11/",
-          "estado": "links encontrados",
-          "links": 3
-        },
-        {
-          "pagina": "https://www.fuvest.br/residencia-medica-fmusp-inscricoes-prorrogadas-ate-28-10/",
-          "estado": "links encontrados",
-          "links": 2
-        },
-        {
-          "pagina": "https://www.fuvest.br/residencia-medica-fmusp-inscricoes-poderao-ser-feitas-entre-06-e-26-10/",
-          "estado": "links encontrados",
-          "links": 3
+          "estado": "URLError"
         }
       ]
     },
@@ -150,7 +123,7 @@
         {
           "pagina": "https://fundmed.org.br/evento/residencia-medica-hcpa-2027/",
           "estado": "links encontrados",
-          "links": 3
+          "links": 4
         },
         {
           "pagina": "https://www.hcpa.edu.br/ensino/ensino-residencia/residencia-medica",
@@ -193,7 +166,7 @@
         {
           "pagina": "https://www.aremg.org.br/",
           "estado": "links encontrados",
-          "links": 4
+          "links": 5
         },
         {
           "pagina": "https://www.aremg.org.br/detalhes-do-processo/gabarito-preliminar-de-prova--psu-mg-2027/2415",
@@ -201,7 +174,17 @@
           "links": 0
         },
         {
-          "pagina": "https://www.aremg.org.br/detalhes-do-processo/cronograma--processo-de-heteroidentificacao-psu-mg-2027/2424",
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/resultado-preliminar-do-procedimento-de-heteroidentificacao-psu-go-2027/2434",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        },
+        {
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/alteracoes-de-gabaritos-apos-analise-dos-recursos--amil--rede-total-care-2027/2429",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        },
+        {
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/alteracoes-de-gabaritos-apos-analise-dos-recursos--psu-mg-2027/2428",
           "estado": "sem links identificados no HTML",
           "links": 0
         },
@@ -237,7 +220,7 @@
         {
           "pagina": "https://www.upenet.com.br/concursos/2027/27_RED_MED/?concurso=27_resid_Med",
           "estado": "links encontrados",
-          "links": 2
+          "links": 3
         }
       ]
     },
@@ -255,8 +238,7 @@
       "paginas": [
         {
           "pagina": "https://ucamp.org.br/residencia-medica",
-          "estado": "links encontrados",
-          "links": 2
+          "estado": "URLError"
         }
       ]
     },
@@ -290,10 +272,20 @@
         {
           "pagina": "https://www.aremg.org.br/",
           "estado": "links encontrados",
-          "links": 4
+          "links": 5
         },
         {
-          "pagina": "https://www.aremg.org.br/detalhes-do-processo/cronograma--processo-de-heteroidentificacao-psu-mg-2027/2424",
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/resultado-preliminar-do-procedimento-de-heteroidentificacao-psu-go-2027/2434",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        },
+        {
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/alteracoes-de-gabaritos-apos-analise-dos-recursos--amil--rede-total-care-2027/2429",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        },
+        {
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/alteracoes-de-gabaritos-apos-analise-dos-recursos--psu-mg-2027/2428",
           "estado": "sem links identificados no HTML",
           "links": 0
         },
@@ -329,8 +321,7 @@
         },
         {
           "pagina": "https://inscricao.cermam.com.br/index.php/processos/318",
-          "estado": "sem links identificados no HTML",
-          "links": 0
+          "estado": "ValueError"
         }
       ]
     },
@@ -468,7 +459,7 @@
         {
           "pagina": "https://sites.uel.br/proppg/residencias/",
           "estado": "links encontrados",
-          "links": 109
+          "links": 111
         }
       ]
     },
@@ -478,12 +469,17 @@
         {
           "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/",
           "estado": "links encontrados",
-          "links": 6
+          "links": 19
         },
         {
           "pagina": "https://dmd.uem.br/coreme",
           "estado": "links encontrados",
           "links": 2
+        },
+        {
+          "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/049_resultado_da_prova_pratica_residencia_medica_inicio_2027-2.pdf/view",
+          "estado": "links encontrados",
+          "links": 3
         },
         {
           "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/planilha-media-global-do-internato-excel-modelo-coreme.xlsx",
@@ -492,7 +488,7 @@
         {
           "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027",
           "estado": "links encontrados",
-          "links": 6
+          "links": 19
         }
       ]
     },
@@ -501,8 +497,7 @@
       "paginas": [
         {
           "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
-          "estado": "links encontrados",
-          "links": 21
+          "estado": "URLError"
         }
       ]
     },
@@ -520,8 +515,7 @@
       "paginas": [
         {
           "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
-          "estado": "links encontrados",
-          "links": 32
+          "estado": "URLError"
         }
       ]
     },
@@ -550,18 +544,11 @@
       "paginas": [
         {
           "pagina": "https://emescam.br/candidato/residencia-medica/residencia-medica-gabaritos/",
-          "estado": "links encontrados",
-          "links": 1
+          "estado": "URLError"
         },
         {
           "pagina": "https://emescam.br/candidato/residencia-medica/residencia-medica-editais/",
-          "estado": "links encontrados",
-          "links": 1
-        },
-        {
-          "pagina": "https://emescam.br/candidato/residencia-medica/",
-          "estado": "links encontrados",
-          "links": 1
+          "estado": "URLError"
         }
       ]
     },
@@ -608,13 +595,7 @@
       "paginas": [
         {
           "pagina": "https://erastogaertner.com.br/residencia-medica-2026-27-217/",
-          "estado": "links encontrados",
-          "links": 1
-        },
-        {
-          "pagina": "https://erastogaertner.com.br/residencia-medica-2026-2027-220/",
-          "estado": "links encontrados",
-          "links": 2
+          "estado": "URLError"
         }
       ]
     },
