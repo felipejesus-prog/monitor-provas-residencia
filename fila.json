@@ -3754,5 +3754,104 @@
     "versao": "",
     "seq": 413,
     "vistoEm": "2026-12-15T01:48:06+00:00"
+  },
+  {
+    "fonte": "psu-mg",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/detalhes-do-processo/resultado-dos-recursos-contra-o-resultado-preliminar-do-procedimento-de-heteroidentificacao--psu-mg-2027/2443",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 414,
+    "vistoEm": "2026-12-21T15:26:16+00:00"
+  },
+  {
+    "fonte": "psu-mg",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/detalhes-do-processo/retificacao-resultado-das-notas-da-prova--psu-mg-2027/2444",
+    "sinal": "retificacao",
+    "versao": "",
+    "seq": 415,
+    "vistoEm": "2026-12-21T15:26:16+00:00"
+  },
+  {
+    "fonte": "psu-go",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/detalhes-do-processo/resultado-dos-recursos-contra-o-resultado-preliminar-do-procedimento-de-heteroidentificacao--psu-mg-2027/2443",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 416,
+    "vistoEm": "2026-12-21T15:26:16+00:00"
+  },
+  {
+    "fonte": "psu-go",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/detalhes-do-processo/retificacao-resultado-das-notas-da-prova--psu-mg-2027/2444",
+    "sinal": "retificacao",
+    "versao": "",
+    "seq": 417,
+    "vistoEm": "2026-12-21T15:26:16+00:00"
+  },
+  {
+    "fonte": "famema",
+    "pagina": "https://www.famema.br/pos-graduacao-lato-sensu/residencia-medica/",
+    "url": "https://www.famema.br/wp-content/uploads/2026/12/SEI_0132135571_FAMEMA_Edital_48.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 418,
+    "vistoEm": "2026-12-21T15:26:16+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/EDITAL-COREME-RM031-2026-RESIDENCIA-MEDICA-primeira-convocacao.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 419,
+    "vistoEm": "2026-12-21T15:26:16+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/FORMULARIOS-DE-MATRICULA-HU-RESIDENCIA-MEDICA-2027.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 420,
+    "vistoEm": "2026-12-21T15:26:16+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/TERMO-DE-CANCELAMENTO-DE-MATRICULADE-RESIDENCIA-MEDICINA-2027.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 421,
+    "vistoEm": "2026-12-21T15:26:16+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/EDITAL-COREME-RM029-2026-INCLUSAO-PCD.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 422,
+    "vistoEm": "2026-12-21T15:26:16+00:00"
+  },
+  {
+    "fonte": "uel",
+    "pagina": "https://sites.uel.br/proppg/residencias/",
+    "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/EDITAL-DE-CONVOCACAO-RESIDENCIA-2027.pdf",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 423,
+    "vistoEm": "2026-12-21T15:26:16+00:00"
+  },
+  {
+    "fonte": "uem",
+    "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/",
+    "url": "https://dmd.uem.br/coreme/processo-seletivo/2027/050_resultado_recurso_prova_pratica_concurso_residencia_medica-2027-2.pdf",
+    "sinal": "retificacao",
+    "versao": "",
+    "seq": 424,
+    "vistoEm": "2026-12-21T15:26:16+00:00"
   }
 ]

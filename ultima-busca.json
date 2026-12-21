@@ -1,14 +1,14 @@
 {
-  "consulta": "2026-12-15T01:48:06+00:00",
-  "novos": 24,
-  "total": 413,
+  "consulta": "2026-12-21T15:26:16+00:00",
+  "novos": 11,
+  "total": 424,
   "cobertura": [
     {
       "fonte": "enare",
       "paginas": [
         {
           "pagina": "https://www.gov.br/ebserh/pt-br/hospitais-universitarios/enare",
-          "estado": "URLError"
+          "estado": "TimeoutError"
         },
         {
           "pagina": "https://enare2026.conhecimento.fgv.br/",
@@ -22,7 +22,8 @@
         },
         {
           "pagina": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enamed/provas-e-gabaritos",
-          "estado": "URLError"
+          "estado": "links encontrados",
+          "links": 1
         }
       ]
     },
@@ -166,7 +167,7 @@
         {
           "pagina": "https://www.aremg.org.br/",
           "estado": "links encontrados",
-          "links": 5
+          "links": 4
         },
         {
           "pagina": "https://www.aremg.org.br/detalhes-do-processo/gabarito-preliminar-de-prova--psu-mg-2027/2415",
@@ -174,17 +175,7 @@
           "links": 0
         },
         {
-          "pagina": "https://www.aremg.org.br/detalhes-do-processo/resultado-preliminar-do-procedimento-de-heteroidentificacao-psu-go-2027/2434",
-          "estado": "sem links identificados no HTML",
-          "links": 0
-        },
-        {
-          "pagina": "https://www.aremg.org.br/detalhes-do-processo/alteracoes-de-gabaritos-apos-analise-dos-recursos--amil--rede-total-care-2027/2429",
-          "estado": "sem links identificados no HTML",
-          "links": 0
-        },
-        {
-          "pagina": "https://www.aremg.org.br/detalhes-do-processo/alteracoes-de-gabaritos-apos-analise-dos-recursos--psu-mg-2027/2428",
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/resultado-dos-recursos-contra-o-resultado-preliminar-do-procedimento-de-heteroidentificacao--psu-mg-2027/2443",
           "estado": "sem links identificados no HTML",
           "links": 0
         },
@@ -238,7 +229,8 @@
       "paginas": [
         {
           "pagina": "https://ucamp.org.br/residencia-medica",
-          "estado": "URLError"
+          "estado": "links encontrados",
+          "links": 2
         }
       ]
     },
@@ -272,20 +264,10 @@
         {
           "pagina": "https://www.aremg.org.br/",
           "estado": "links encontrados",
-          "links": 5
+          "links": 4
         },
         {
-          "pagina": "https://www.aremg.org.br/detalhes-do-processo/resultado-preliminar-do-procedimento-de-heteroidentificacao-psu-go-2027/2434",
-          "estado": "sem links identificados no HTML",
-          "links": 0
-        },
-        {
-          "pagina": "https://www.aremg.org.br/detalhes-do-processo/alteracoes-de-gabaritos-apos-analise-dos-recursos--amil--rede-total-care-2027/2429",
-          "estado": "sem links identificados no HTML",
-          "links": 0
-        },
-        {
-          "pagina": "https://www.aremg.org.br/detalhes-do-processo/alteracoes-de-gabaritos-apos-analise-dos-recursos--psu-mg-2027/2428",
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/resultado-dos-recursos-contra-o-resultado-preliminar-do-procedimento-de-heteroidentificacao--psu-mg-2027/2443",
           "estado": "sem links identificados no HTML",
           "links": 0
         },
@@ -383,7 +365,7 @@
         {
           "pagina": "https://www.famema.br/pos-graduacao-lato-sensu/residencia-medica/",
           "estado": "links encontrados",
-          "links": 2
+          "links": 3
         }
       ]
     },
@@ -407,15 +389,18 @@
         },
         {
           "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/coordenacao-da-coreme/",
-          "estado": "HTTP 503"
+          "estado": "links encontrados",
+          "links": 7
         },
         {
           "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/inscricao-coreme-estagio-profissional-fellowship-2027/",
-          "estado": "HTTP 503"
+          "estado": "links encontrados",
+          "links": 7
         },
         {
           "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/inscricao-processo-seletivo-da-residencia-medica-vagas-remanescentes/",
-          "estado": "HTTP 503"
+          "estado": "links encontrados",
+          "links": 7
         }
       ]
     },
@@ -448,8 +433,7 @@
         },
         {
           "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
-          "estado": "links encontrados",
-          "links": 19
+          "estado": "TimeoutError"
         }
       ]
     },
@@ -459,7 +443,7 @@
         {
           "pagina": "https://sites.uel.br/proppg/residencias/",
           "estado": "links encontrados",
-          "links": 111
+          "links": 116
         }
       ]
     },
@@ -477,11 +461,6 @@
           "links": 2
         },
         {
-          "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/049_resultado_da_prova_pratica_residencia_medica_inicio_2027-2.pdf/view",
-          "estado": "links encontrados",
-          "links": 3
-        },
-        {
           "pagina": "https://dmd.uem.br/coreme/processo-seletivo/2027/planilha-media-global-do-internato-excel-modelo-coreme.xlsx",
           "estado": "documento direto; conferir localmente"
         },
@@ -497,7 +476,8 @@
       "paginas": [
         {
           "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
-          "estado": "URLError"
+          "estado": "links encontrados",
+          "links": 21
         }
       ]
     },
@@ -506,7 +486,8 @@
       "paginas": [
         {
           "pagina": "https://nucepe.uespi.br/2026_sel_residencias_uespi_edital_hgv_hilp-2/",
-          "estado": "URLError"
+          "estado": "links encontrados",
+          "links": 1
         }
       ]
     },
@@ -515,7 +496,8 @@
       "paginas": [
         {
           "pagina": "https://residencia.cmmg.edu.br/?edital=residencia-medica-2027",
-          "estado": "URLError"
+          "estado": "links encontrados",
+          "links": 32
         }
       ]
     },
@@ -544,11 +526,18 @@
       "paginas": [
         {
           "pagina": "https://emescam.br/candidato/residencia-medica/residencia-medica-gabaritos/",
-          "estado": "URLError"
+          "estado": "links encontrados",
+          "links": 1
         },
         {
           "pagina": "https://emescam.br/candidato/residencia-medica/residencia-medica-editais/",
-          "estado": "URLError"
+          "estado": "links encontrados",
+          "links": 1
+        },
+        {
+          "pagina": "https://emescam.br/candidato/residencia-medica/",
+          "estado": "links encontrados",
+          "links": 1
         }
       ]
     },
@@ -557,7 +546,7 @@
       "paginas": [
         {
           "pagina": "https://www.esp.pb.gov.br/editais/editais-abertos",
-          "estado": "URLError"
+          "estado": "HTTP 403"
         }
       ]
     },
@@ -595,7 +584,8 @@
       "paginas": [
         {
           "pagina": "https://erastogaertner.com.br/residencia-medica-2026-27-217/",
-          "estado": "URLError"
+          "estado": "sem links identificados no HTML",
+          "links": 0
         }
       ]
     },
