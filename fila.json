@@ -3853,5 +3853,59 @@
     "versao": "",
     "seq": 424,
     "vistoEm": "2026-12-21T15:26:16+00:00"
+  },
+  {
+    "fonte": "psu-mg",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/detalhes-do-processo/resultado-das-notas-da-prova--psu-go-2027/2449",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 425,
+    "vistoEm": "2026-12-28T16:42:38+00:00"
+  },
+  {
+    "fonte": "psu-mg",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/detalhes-do-processo/comunicado-de-atraso-no-processo-de-correcao-das-provas--psu-go-2027/2448",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 426,
+    "vistoEm": "2026-12-28T16:42:38+00:00"
+  },
+  {
+    "fonte": "ses-pe",
+    "pagina": "https://www.upenet.com.br/concursos/2027/27_RED_MED/?concurso=27_resid_Med",
+    "url": "https://www.upenet.com.br/concursos/2027/27_RED_MED/GABARITO/GABARITO_PRELIMINAR_ACESSO_DIRETO.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 427,
+    "vistoEm": "2026-12-28T16:42:38+00:00"
+  },
+  {
+    "fonte": "ses-pe",
+    "pagina": "https://www.upenet.com.br/concursos/2027/27_RED_MED/?concurso=27_resid_Med",
+    "url": "https://www.upenet.com.br/concursos/2027/27_RED_MED/GABARITO/GABARITO_PRELIMINAR_GRUPOS.pdf",
+    "sinal": "gabarito-preliminar",
+    "versao": "",
+    "seq": 428,
+    "vistoEm": "2026-12-28T16:42:38+00:00"
+  },
+  {
+    "fonte": "psu-go",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/detalhes-do-processo/resultado-das-notas-da-prova--psu-go-2027/2449",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 429,
+    "vistoEm": "2026-12-28T16:42:38+00:00"
+  },
+  {
+    "fonte": "psu-go",
+    "pagina": "https://www.aremg.org.br/",
+    "url": "https://www.aremg.org.br/detalhes-do-processo/comunicado-de-atraso-no-processo-de-correcao-das-provas--psu-go-2027/2448",
+    "sinal": "selecao",
+    "versao": "",
+    "seq": 430,
+    "vistoEm": "2026-12-28T16:42:38+00:00"
   }
 ]

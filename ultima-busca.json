@@ -1,14 +1,14 @@
 {
-  "consulta": "2026-12-21T15:26:16+00:00",
-  "novos": 11,
-  "total": 424,
+  "consulta": "2026-12-28T16:42:38+00:00",
+  "novos": 6,
+  "total": 430,
   "cobertura": [
     {
       "fonte": "enare",
       "paginas": [
         {
           "pagina": "https://www.gov.br/ebserh/pt-br/hospitais-universitarios/enare",
-          "estado": "TimeoutError"
+          "estado": "HTTP 404"
         },
         {
           "pagina": "https://enare2026.conhecimento.fgv.br/",
@@ -175,7 +175,12 @@
           "links": 0
         },
         {
-          "pagina": "https://www.aremg.org.br/detalhes-do-processo/resultado-dos-recursos-contra-o-resultado-preliminar-do-procedimento-de-heteroidentificacao--psu-mg-2027/2443",
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/resultado-das-notas-da-prova--psu-go-2027/2449",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        },
+        {
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/comunicado-de-atraso-no-processo-de-correcao-das-provas--psu-go-2027/2448",
           "estado": "sem links identificados no HTML",
           "links": 0
         },
@@ -211,7 +216,7 @@
         {
           "pagina": "https://www.upenet.com.br/concursos/2027/27_RED_MED/?concurso=27_resid_Med",
           "estado": "links encontrados",
-          "links": 3
+          "links": 5
         }
       ]
     },
@@ -267,7 +272,12 @@
           "links": 4
         },
         {
-          "pagina": "https://www.aremg.org.br/detalhes-do-processo/resultado-dos-recursos-contra-o-resultado-preliminar-do-procedimento-de-heteroidentificacao--psu-mg-2027/2443",
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/resultado-das-notas-da-prova--psu-go-2027/2449",
+          "estado": "sem links identificados no HTML",
+          "links": 0
+        },
+        {
+          "pagina": "https://www.aremg.org.br/detalhes-do-processo/comunicado-de-atraso-no-processo-de-correcao-das-provas--psu-go-2027/2448",
           "estado": "sem links identificados no HTML",
           "links": 0
         },
@@ -389,18 +399,15 @@
         },
         {
           "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/coordenacao-da-coreme/",
-          "estado": "links encontrados",
-          "links": 7
+          "estado": "HTTP 503"
         },
         {
           "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/inscricao-coreme-estagio-profissional-fellowship-2027/",
-          "estado": "links encontrados",
-          "links": 7
+          "estado": "HTTP 503"
         },
         {
           "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/inscricao-processo-seletivo-da-residencia-medica-vagas-remanescentes/",
-          "estado": "links encontrados",
-          "links": 7
+          "estado": "HTTP 503"
         }
       ]
     },
@@ -433,7 +440,8 @@
         },
         {
           "pagina": "https://saude.sc.gov.br/index.php/pt/ses-sc/unidades-de-saude/hospital-governador-celso-ramos-hgcr/residencia-medica-hgcr/residencia-medica-programas-hgcr",
-          "estado": "TimeoutError"
+          "estado": "links encontrados",
+          "links": 19
         }
       ]
     },
@@ -476,8 +484,7 @@
       "paginas": [
         {
           "pagina": "https://www.hospitalregional.ms.gov.br/programas-e-projetos/programa-residencia-medica/",
-          "estado": "links encontrados",
-          "links": 21
+          "estado": "URLError"
         }
       ]
     },
@@ -486,8 +493,7 @@
       "paginas": [
         {
           "pagina": "https://nucepe.uespi.br/2026_sel_residencias_uespi_edital_hgv_hilp-2/",
-          "estado": "links encontrados",
-          "links": 1
+          "estado": "URLError"
         }
       ]
     },
